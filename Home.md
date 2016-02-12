@@ -12,5 +12,5 @@ WeatherBasedSimulationFramework/doc/images/WBSFramework.jpg
 
 Weather-Based Simulation framework is used by the Weather-Based Simulation Project.
 is separated into 2 main parts:
-* [Tools](WeatherBasedSimulationFramework/doc/images/WBSTools.jpg)
-* [Models]()
+* [Tools](https://github.com/RNCan/WeatherBasedSimulationFramework/wiki/Weather-Base-Simulation-Tools)
+* [Models](https://github.com/RNCan/WeatherBasedSimulationFramework/wiki/Weather-Base-Simulation-Models)
