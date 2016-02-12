@@ -1,5 +1,5 @@
 # Weather-Based Simulation Framework
-![Logo](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/master/doc/images/WBSFLogo.png)
+![Logo](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/master/doc/images/WBSFLogo.jpg)
 
 
 ## Overview
