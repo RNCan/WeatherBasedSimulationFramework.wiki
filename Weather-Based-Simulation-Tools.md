@@ -3,7 +3,7 @@
 
 
 Tools:
-* ![BioSIM](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/master/doc/images/BioSIM11.jpg)
+* BioSIM
 * WeatherUpdater
 * HourlyEditor
 * DailyEditor
