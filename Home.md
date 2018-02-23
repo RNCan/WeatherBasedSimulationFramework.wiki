@@ -9,7 +9,7 @@ These forecasts can form the basis of management plans aimed at the optimization
 
 [Inside the framework](https://github.com/RNCan/WeatherBasedSimulationFramework/wiki/Weather-Based-Simulation-Framework)
 
-![BigPicture](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/master/doc/images/General.jpg)
+![BigPicture](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/master/doc/images/GeneralEng.jpg)
 
 
 ## Weather-Based Simulation Project
