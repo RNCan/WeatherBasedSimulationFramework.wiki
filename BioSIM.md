@@ -939,7 +939,7 @@ The next section describes each of these steps in detail.
 
 The choice of nearest weather stations for a given simulation point is made by category of weather information (temperature, precipitation, humidity, wind) and (for observed data) by year. The nearest distance is computed as *cartesian distance:* the nearest station(s) are selected on the basis of the straight-line distance *d* between simulation point and weather station. Differences in latitude (X), longitude (Y) and elevation (Z) are all in km. Elevation is given 100× more weight because of its profound effect on temperature and precipitation (for temperature, a 100 km difference in latitude is roughly equivalent to 0.1 km in elevation):
 
-![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image23.png)
+![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image23.png)
 
 The number of stations of each type (Normals and observation) matched with each location can be set by the user (BioSIM recommends 4-8). The stations selected from each databases are independent.
 
@@ -975,33 +975,34 @@ Monthly precipitation normals (average and variance) are used to generate simula
 
 ### Generation of daily relative humidity and dew point from monthly normals
 
-Relative humidity normals in BioSIM are 12 monthly averages ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image16.png) (*r* is daily relative humidity/100, with 0 ≤ *r *≤ 1) and 12 monthly ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image15.png)(standard deviations of *r*). Daily stochastic values of *r* are generated using the Beta distribution:
+Relative humidity normals in BioSIM are 12 monthly averages ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image16.png) (*r* is daily relative humidity/100, with 0 ≤ *r *≤ 1) and 12 monthly ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image15.png)(standard deviations of *r*). Daily stochastic values of *r* are generated using the Beta distribution:
 
-![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image14.png) \[1\]
+
+![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image14.png) \[1\]
 
 where
 
-![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image13.png) \[2\]
+![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image13.png) \[2\]
 
 The physics for dew point calculations were taken from Whiteman, CD (2000) Mountain meteorology: Fundamentals and applications. Oxford University Press, NY. P 302-305. After a few simple algebraic transformations from fundamental thermodynamics, dew point (temperature in ºC) is given by:
 
-![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image12.png) \[3\]
+![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image12.png) \[3\]
 
 where *T* is air temperature (ºC), R~v~ = 461 J/ºK/kg is the gas constant of water vapor, L = 2.5×10^6^ J/kg is the latent heat of water over water (when there is no sublimation from vapor to ice), and *r* is relative humidity/100 as defined above.
 
 ### Generation of daily wind speed from monthly normals
 
-Wind speed normals in BioSIM are 12 monthly averages ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image11.png) and standard deviations ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image19.png) of ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image18.png)=ln(daily mean wind speed, in km/h). Stochastic daily wind speed values *w* (km/h) are generated at random from the log-normal distribution:
+Wind speed normals in BioSIM are 12 monthly averages ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image11.png) and standard deviations ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image19.png) of ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image18.png)=ln(daily mean wind speed, in km/h). Stochastic daily wind speed values *w* (km/h) are generated at random from the log-normal distribution:
 
-> ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image17.png) \[4\]
+> ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image17.png) \[4\]
 
 ### Generation of snowfall and snow water equivalent
 
 This module was calibrated from locations in Canada, from Brown et al. 2003 (Brown RD, Brasnett B, Robinson D (2003) Gridded North American monthly snow depth and snow water equivalent for GCM evaluation. Atmosphere and Ocean 41: 1-14). For locations above 30°N in North America (between -180° and -50°E), the temperatures at which precipitation falls as snow and at which snow melts are functions of longitude:
 
-![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image3.png) \[5\]
+![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image3.png) \[5\]
 
-![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image2.png) \[6\]
+![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image2.png) \[6\]
 
 (longitude expressed in decimal degrees East, negative in the western hemisphere, positive in the eastern hemisphere). For any point outside of this range, *T~snow~*= -0.519 and *T~melt~*=-8.062 are used.
 
@@ -1207,7 +1208,7 @@ Extensive replication: 150
 
 No number of replications provides constant output. The important thing to remember is to use a number of replications that provides what the user is ready to consider as "close enough" constancy (tolerance for differences between runs depends on the problem being studied and the user's need for output constancy). One of the factors that can influence the variability between runs is variability of Normals disaggregation. As a general rule, the relationship between inter-run variability and the variability of an output variable can be estimated with:
 
-![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image1.png)
+![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image1.png)
 
 where *D~r~* is the inter-run standard deviation and *D~v~* is the standard deviation of the output variable. A preliminary simulation may be useful to obtain an estimate of *D~v~*.
 
@@ -1804,13 +1805,13 @@ Universal Kriging with external drift is a commonly used interpolation method (s
 
 The classical Inverse Weighted Distance (IWD) interpolation method computes the value of a variable *u* at location (*x*, *y*) by calculating the average of *N* nearby values *u~i~* at locations (*x~i~*, *y~i~*), weighted by the inverse of their distance *d~i~* to the point of interpolation:
 
-![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image8.png)where ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image10.png)and ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image5.png)
+![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image8.png)where ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image10.png)and ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image5.png)
 
 Here*, P* is a positive exponent, called the power parameter, specified in the Power field (typically, *P* = 2). The number of nearby value used in averaging, *N,* is specified in the **Number of points** field in this dialog.
 
 A modified method, thought to produce superior interpolated surface, uses a different weight function:
 
-![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image6.png) where ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image4.png) and *h*~max~ is the maximum distance *h* among the *N* neighbours used in the averaging.
+![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image6.png) where ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/1c94ffdf9b283504874d4a574d85e834c99dcdf0/doc/images/image4.png) and *h*~max~ is the maximum distance *h* among the *N* neighbours used in the averaging.
 
 **Method** field: Select either Classical or Modified, or let BioSIM choose the best.
 
