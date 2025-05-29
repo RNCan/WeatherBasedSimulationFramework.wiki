@@ -386,7 +386,7 @@ BioSIM is distributed without charge. However, the Canadian Forest Service canno
 
 BioSIM, documentation, tutorial and demo can be accessed here:
 
-[[https://apps-scf-cfs.nrcan.gc.ca/biosim]{.underline}](https://apps-scf-cfs.nrcan.gc.ca/biosim)
+[[https://apps-scf-cfs.nrcan.gc.ca/biosim]](https://apps-scf-cfs.nrcan.gc.ca/biosim)
 
 Optionally, it's also available on the FTP:
 
