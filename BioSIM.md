@@ -390,7 +390,7 @@ BioSIM, documentation, tutorial and demo can be accessed here:
 
 Optionally, it's also available on the FTP:
 
-[<ftp://ftp.cfl.scf.rncan.gc.ca/regniere/software/>BioSIM/]{.underline}
+[<ftp://ftp.cfl.scf.rncan.gc.ca/regniere/software/>BioSIM/]
 
 The user must download BioSIM11_x_x.zip on the destination computer and unzip it somewhere on the computer.
 
@@ -398,7 +398,7 @@ A complete demo with default databases is also provide: DemoBioSIM.zip
 
 Advanced user can also download many databases from the FTP site:
 
-[[ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11]{.underline}](ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11)
+[[ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11]](ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11)
 
 Note that FTP link is no longer accessible by web browser like Google Chrome or Microsoft Edge. User must use Windows file explorer or FTP application like FileZilla.
 
@@ -472,7 +472,7 @@ Seven sources of input can be provided to BioSIM:
 
 - Models (accessible through the Linked Data Manager)
 
-- Model Input (specific to each model and accessible through the Model Editor's *[Input]{.underline}* tab)
+- Model Input (specific to each model and accessible through the Model Editor's *[Input]* tab)
 
 - Weather Input (accessible through the Weather Generator Input Editor)
 
@@ -569,23 +569,23 @@ BioSIM assembles weather data for weather generation at each point in the suppli
 
 The Normals Database contains long-term (30-year) monthly statistics that are updated on a decadal cycle. Several Normals databases (e.g. the most recent update of North American normals Canada-USA 1991-2020, Central and South America, Europe and the World) are available at:
 
-[[ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Normals/]{.underline}](ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Normals/).
+[[ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Normals/]](ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Normals/).
 
 Databases taking into account climatic change predictions are available at:
 
-[<ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Normals/ClimateChange>.]{.underline}
+[<ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Normals/ClimateChange>.]
 
-Requests for personalised databases can be made to the [[development team]{.underline}](#technical-support).
+Requests for personalised databases can be made to the [[development team]](#technical-support).
 
 **Daily and Hourly Database:**
 
 Observed daily/hourly weather data up to the current day are contained in a Daily/Hourly Database. Forecasts can also be included in the Daily/Hourly Database and are used when short-term weather predictions are needed to obtain more accurate model forecasts (such as during pest control operations using pesticide applications). Several Daily databases are available at:
 
-[[ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Daily/]{.underline}](ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Daily/).
+[[ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Daily/]](ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Daily/).
 
 And several Hourly databases are available at:
 
-[[ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Hourly/]{.underline}](ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Hourly/).
+[[ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Hourly/]](ftp://ftp.cfl.scf.rncan.gc.ca/regniere/Data11/Weather/Hourly/).
 
 Please note that a Canadian Daily and Hourly database containing weather data for the last two years is available and is updated frequently (usually daily).
 
@@ -963,15 +963,15 @@ There are four zones with different default continental gradients:
 
 ### Correction for slope and aspect
 
-If the simulation point's slope and aspect coordinates are non-zero, an overheating factor is applied to maximum daily temperatures. This overheating factor depends on the type of surface being modeled (its albedo). By default, BioSIM uses a conifer canopy, where overheating by sunlight leads to maximum temperatures exceeding observed maxima by at most 4°C with a summertime daily range of 20°C, corresponding to the effect of bright sunlight on a forested canopy. It is assumed that all weather stations in the weather databases are on level ground. For mathematical details of this adjustment, see [[Régnière (1996)]{.underline}](#bookmark=id.2qyvtn6cra7o).
+If the simulation point's slope and aspect coordinates are non-zero, an overheating factor is applied to maximum daily temperatures. This overheating factor depends on the type of surface being modeled (its albedo). By default, BioSIM uses a conifer canopy, where overheating by sunlight leads to maximum temperatures exceeding observed maxima by at most 4°C with a summertime daily range of 20°C, corresponding to the effect of bright sunlight on a forested canopy. It is assumed that all weather stations in the weather databases are on level ground. For mathematical details of this adjustment, see [[Régnière (1996)]](#bookmark=id.2qyvtn6cra7o).
 
 ### Generation of daily temperature from monthly normals
 
-BioSIM interpolates linearly between monthly mean temperatures to produce expected daily normal (mean) minimum and maximum temperatures. Addition of daily fluctuations to input temperature regimes is necessary to simulate the development of cold-blooded animals and plants, because of the so-called Kaufmann effect (Worner, S.P. (1992) Performance of phenological models under variable temperature regimes: consequences of the Kaufmann or rate summation effect. Environ. Entomol. 21: 689-699, Doi: [[10.1093/ee/21.4.689]{.mark}](https://doi.org/10.1093/ee/21.4.689)), and to include the occurrence of extremes in simulations. Biological responses to temperature are notoriously non-linear. That is true even with so-called linear degree-day models, as the main source of non-linearity occurs around threshold temperatures. Fluctuations of temperature across thresholds result in a net acceleration of development (warm temperature accelerates development more than cool temperature decreases it). Thus, simulations based on normals (mean temperatures) underestimate development compared with actual (fluctuating) temperatures. The need for stochastic variation in normals was discussed in Régnière & Bolstad (1994). The method used in BioSIM to generate daily values from monthly statistics is described in [[Régnière & St-Amant (2007)]{.underline}](#bookmark=id.i7n6kr1s2xjj).
+BioSIM interpolates linearly between monthly mean temperatures to produce expected daily normal (mean) minimum and maximum temperatures. Addition of daily fluctuations to input temperature regimes is necessary to simulate the development of cold-blooded animals and plants, because of the so-called Kaufmann effect (Worner, S.P. (1992) Performance of phenological models under variable temperature regimes: consequences of the Kaufmann or rate summation effect. Environ. Entomol. 21: 689-699, Doi: [[10.1093/ee/21.4.689]{.mark}](https://doi.org/10.1093/ee/21.4.689)), and to include the occurrence of extremes in simulations. Biological responses to temperature are notoriously non-linear. That is true even with so-called linear degree-day models, as the main source of non-linearity occurs around threshold temperatures. Fluctuations of temperature across thresholds result in a net acceleration of development (warm temperature accelerates development more than cool temperature decreases it). Thus, simulations based on normals (mean temperatures) underestimate development compared with actual (fluctuating) temperatures. The need for stochastic variation in normals was discussed in Régnière & Bolstad (1994). The method used in BioSIM to generate daily values from monthly statistics is described in [[Régnière & St-Amant (2007)]](#bookmark=id.i7n6kr1s2xjj).
 
 ### Generation of daily precipitation from monthly normals
 
-Monthly precipitation normals (average and variance) are used to generate simulated daily precipitation, which is distributed stochastically within each month according to the daily range of temperature. The higher the range, the less likely it is that precipitation will occur. If the simulator predicts precipitation on a given day, the amount is also inversely proportional to the day's temperature range. Total simulated monthly precipitation is also a random variable determined from the mean total (normal) and its variance (also contained in BioSIM's Normals Databases). The details of daily precipitation generation from monthly normals by BioSIM are given in [[Régnière & St-Amant (2007)]{.underline}](#bookmark=id.i7n6kr1s2xjj).
+Monthly precipitation normals (average and variance) are used to generate simulated daily precipitation, which is distributed stochastically within each month according to the daily range of temperature. The higher the range, the less likely it is that precipitation will occur. If the simulator predicts precipitation on a given day, the amount is also inversely proportional to the day's temperature range. Total simulated monthly precipitation is also a random variable determined from the mean total (normal) and its variance (also contained in BioSIM's Normals Databases). The details of daily precipitation generation from monthly normals by BioSIM are given in [[Régnière & St-Amant (2007)]](#bookmark=id.i7n6kr1s2xjj).
 
 ### Generation of daily relative humidity and dew point from monthly normals
 
@@ -1008,7 +1008,7 @@ This module was calibrated from locations in Canada, from Brown et al. 2003 (Bro
 
 ### Generation of Solar radiation
 
-The amount of solar radiation is calculated by a module extracted from MTCLIM Version 4.3 (Peter Thornton, Numerical Terradynamic Simulation Group, School of forestry, University of Montana, Missoula, MT, USA), at [[http://www.ntsg.umt.edu/project/mtclim]{.underline}](http://www.ntsg.umt.edu/project/mt-clim.php).
+The amount of solar radiation is calculated by a module extracted from MTCLIM Version 4.3 (Peter Thornton, Numerical Terradynamic Simulation Group, School of forestry, University of Montana, Missoula, MT, USA), at [[http://www.ntsg.umt.edu/project/mtclim]](http://www.ntsg.umt.edu/project/mt-clim.php).
 
 ### Assembly of the regime
 
@@ -1046,7 +1046,7 @@ In the Linked Data Manager's dialog each tab is used to select the type of data 
 
 The main list field of each tab lists all the files (databases) found for the requested type of data. If the file the user is searching for does not appear in the appropriate list, it must either be linked (![Link_A_Database](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image76.jpg)) into the Linked Data Manager, or copied into a directory that is already linked to BioSIM.
 
-The user can change the Weather or Input Maps (DEMs) directories that are linked to BioSIM via the *Directories* page of the Options dialog (![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image113.png)[)]{.underline}.
+The user can change the Weather or Input Maps (DEMs) directories that are linked to BioSIM via the *Directories* page of the Options dialog (![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image113.png)[)].
 
 The read-only field at the bottom of the Linked Data Manager dialog always shows the full name and path of the selected file (database).
 
@@ -1124,7 +1124,7 @@ Buttons specific to the *Input Maps (DEMs)* page are as follows:
 
 Before a DEM can be linked to BioSIM, the projection information must be specified. If BioSIM does not recognize the projection of a DEM, it cannot use it. BioSIM itself does not perform changes in DEM projections. For this, other software is needed (QGIS; GDAL Translate; Arc Map).
 
-BioSIM accepts all GDAL Raster formats ([[http://www.gdal.org/formats_list.html]{.underline}](http://www.gdal.org/formats_list.html)) as the DEM's extension. BioSIM recommends the use GeoTIFF (.tif) formats. The Arc/Info export grid binary file format (.flt) is also supported. By default BioSIM generates output maps in the .tif format.
+BioSIM accepts all GDAL Raster formats ([[http://www.gdal.org/formats_list.html]](http://www.gdal.org/formats_list.html)) as the DEM's extension. BioSIM recommends the use GeoTIFF (.tif) formats. The Arc/Info export grid binary file format (.flt) is also supported. By default BioSIM generates output maps in the .tif format.
 
 ### Linked Data Manager, Models page
 
@@ -1545,7 +1545,7 @@ Parameter values can be varied systematically (in regular steps) or randomly.
 
 Once a component has been defined (even before it has been run), an analysis of its outputs can be defined. An analysis can only be run after its parent has been executed.
 
-A new analysis of the currently-selected component (highlighted in the Project window) is defined with the [[Analysis Editor dialog]{.underline}](#_heading=h.t8b2kckp8cv3). This dialog can be accessed by selecting \[Project\] \[Add Analysis...\] from the menu bar, clicking on the Add analysis button ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image44.png) on the first row of the Project window's toolbar, or by right-clicking on the component in the Project window and selecting \[Add Analysis...\] from the Pop-up menu.
+A new analysis of the currently-selected component (highlighted in the Project window) is defined with the [[Analysis Editor dialog]](#_heading=h.t8b2kckp8cv3). This dialog can be accessed by selecting \[Project\] \[Add Analysis...\] from the menu bar, clicking on the Add analysis button ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image44.png) on the first row of the Project window's toolbar, or by right-clicking on the component in the Project window and selecting \[Add Analysis...\] from the Pop-up menu.
 
 The Analysis Editor dialog is composed of five tabs: *General*, *Where*, *When*, *What, Which* and *How* which collectively specify the information to be extracted from the parent component's results.
 
@@ -1821,7 +1821,7 @@ A modified method, thought to produce superior interpolated surface, uses a diff
 
 Thin Plate Splines (TPS) is an interpolation method based on neighbourhood splines. Given a set of *N* neighboring points, the TPS surface is described by parameters that include 6 global affine motion parameters and 2*N* coefficients. These parameters are uniquely defined for each neighbourhood by solving a system of linear equations, and not by regression.
 
-For more information on this interpolation method, see en.wikipedia.org/wiki/Thin_plate_spline. For a thorough discussion see [[www.geometrictools.com/Documentation/ThinPlateSplines.pdf]{.underline}](http://www.geometrictools.com/Documentation/ThinPlateSplines.pdf)
+For more information on this interpolation method, see en.wikipedia.org/wiki/Thin_plate_spline. For a thorough discussion see [[www.geometrictools.com/Documentation/ThinPlateSplines.pdf]](http://www.geometrictools.com/Documentation/ThinPlateSplines.pdf)
 
 ## Displaying mapping results
 
@@ -1869,7 +1869,7 @@ Buttons and fields in the Export window are as follows:
 
 When the Automatically export at execution checkbox ![Cocher](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image41.jpg) is checked, BioSIM automatically exports the results each time the component is executed.
 
-**File name** field**:** Name of the file where the results of the export are to be stored. All exports are saved as CSV files in the [\\Output\\]{.underline} subdirectory of the project.
+**File name** field**:** Name of the file where the results of the export are to be stored. All exports are saved as CSV files in the [\\Output\\] subdirectory of the project.
 
 ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image141.png) Export Now: Export the results into a CSV file in the \\Output\\ subdirectory.
 
@@ -1877,7 +1877,7 @@ When the Automatically export at execution checkbox ![Cocher](https://github.com
 
 ![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image109.png) To Spreadsheet II: Export the results to disk and simultaneously send them to the user's spreadsheet II (e.g. LibreOffice Calc)
 
-![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image111.png) Open Output Directory: Opens the [\\]{.underline}Output[\\]{.underline} subdirectory of the project. In addition to exports, the [\\Output\\]{.underline} subdirectory also contains the results of analyses that are also exported as CSV files.
+![](https://github.com/RNCan/WeatherBasedSimulationFramework/blob/3d635f8b39004eca081a4fb52a807a514a0500bf/doc/images/image111.png) Open Output Directory: Opens the [\\]Output[\\] subdirectory of the project. In addition to exports, the [\\Output\\] subdirectory also contains the results of analyses that are also exported as CSV files.
 
 Format options specific to CSV files (e.g. column separators and decimal delimiters) can be specified in the *Region* page of the Options dialog.
 
@@ -2035,9 +2035,9 @@ Let the possibility to fit different type of curve over biological phenomenon li
 
 For more detail about equations, see document:
 
-[[https://drive.google.com/file/d/1UBbBTND2zKhsGReUBvCyhVMJ5jsDNWAx/view?usp=sharing]{.underline}](https://drive.google.com/file/d/1UBbBTND2zKhsGReUBvCyhVMJ5jsDNWAx/view?usp=sharing) for development.
+[[https://drive.google.com/file/d/1UBbBTND2zKhsGReUBvCyhVMJ5jsDNWAx/view?usp=sharing]](https://drive.google.com/file/d/1UBbBTND2zKhsGReUBvCyhVMJ5jsDNWAx/view?usp=sharing) for development.
 
-[[https://drive.google.com/file/d/1cyHlU_eUFDlcDaX8DLLBsL2fbiGqRTMD/view?usp=share_link]{.underline}](https://drive.google.com/file/d/1cyHlU_eUFDlcDaX8DLLBsL2fbiGqRTMD/view?usp=share_link) for survival.
+[[https://drive.google.com/file/d/1cyHlU_eUFDlcDaX8DLLBsL2fbiGqRTMD/view?usp=share_link]](https://drive.google.com/file/d/1cyHlU_eUFDlcDaX8DLLBsL2fbiGqRTMD/view?usp=share_link) for survival.
 
 ## Clean Up
 
