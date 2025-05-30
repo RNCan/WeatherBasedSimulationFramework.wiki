@@ -1534,7 +1534,7 @@ ice), and *r* is relative humidity/100 as defined above.
 
 Wind speed normals in BioSIM are 12 monthly averages
 ![](./media/image41.png) and standard deviations
-![](./media/image42.png) of ![](./media/image43.wmf)=ln(daily mean wind
+![](./media/image42.png) of ![](./media/image43.png)=ln(daily mean wind
 speed, in km/h). Stochastic daily wind speed values *w* (km/h) are
 generated at random from the log-normal distribution:
 
@@ -3244,7 +3244,7 @@ calculating the average of *N* nearby values *u<sub>i</sub>* at
 locations (*x<sub>i</sub>*, *y<sub>i</sub>*), weighted by the inverse of
 their distance *d<sub>i</sub>* to the point of interpolation:
 
-![](./media/image128.png)where ![](./media/image129.wmf)and
+![](./media/image128.png)where ![](./media/image129.png)and
 ![](./media/image130.png)
 
 Here*, P* is a positive exponent, called the power parameter, specified
@@ -3255,7 +3255,7 @@ this dialog.
 A modified method, thought to produce superior interpolated surface,
 uses a different weight function:
 
-![](./media/image131.png) where ![](./media/image132.wmf) and
+![](./media/image131.png) where ![](./media/image132.png) and
 *h*<sub>max</sub> is the maximum distance *h* among the *N* neighbours
 used in the averaging.
 
