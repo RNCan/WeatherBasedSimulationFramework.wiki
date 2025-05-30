@@ -1,7 +1,6 @@
 **BioSIM 11** USER’S MANUAL
 
-<img src="E:\Project\doc\English/media/image3.png"
-style="width:3.7924in;height:3.81528in" />
+<img src="./media/image3.png" style="width:3.7924in;height:3.81528in" />
 
 **Jacques Régnière**
 
@@ -369,7 +368,7 @@ software is its ability to combine actual daily/hourly weather records
 (including short-term forecasts) and disaggregated normals in a single
 operation.
 
-<img src="E:\Project\doc\English/media/image4.jpeg"
+<img src="./media/image4.jpeg"
 style="width:5.20833in;height:9.02431in" />
 
 BioSIM provides extensive output analysis functions to summarize model
@@ -728,7 +727,7 @@ English)\] in the menu bar.
 ### Graphic user Interface
 
 To start BioSIM, the user must double-click on the BioSIM application
-<img src="E:\Project\doc\English/media/image5.jpeg"
+<img src="./media/image5.jpeg"
 style="width:0.22002in;height:0.23125in" /> located on the main
 directory.
 
@@ -889,7 +888,7 @@ Show notifications concerning the last execution.
 
 **Project window**: Add a new component to the project
 
-<img src="E:\Project\doc\English/media/image8.jpeg"
+<img src="./media/image8.jpeg"
 style="width:2.93333in;height:2.39583in" />The main window’s toolbar
 buttons contains the usual Windows functions for editing, opening,
 saving, or cut and paste. Many of the buttons, however, are specific to
@@ -902,15 +901,13 @@ and Export that can be moved around and closed at will.
 The four secondary windows can be configured by the user. When a
 secondary window is moved/dragged using the mouse, two pictograms appear
 on screen; one surrounding the main window, and one in the main window
-(<img src="E:\Project\doc\English/media/image9.jpeg"
-style="width:0.15in;height:0.15in" alt="Fenêtres_principale" />) or in
-whichever secondary window
-(<img src="E:\Project\doc\English/media/image10.jpeg"
-style="width:0.15in;height:0.15625in" alt="Fenêtres_secondaire" />) the
-user is attempting to drag the first secondary window. These pictograms
-highlight the area where the secondary window currently being dragged
-will be docked once it is released. The secondary windows can also be
-left free (undocked).
+(<img src="./media/image9.jpeg" style="width:0.15in;height:0.15in"
+alt="Fenêtres_principale" />) or in whichever secondary window
+(<img src="./media/image10.jpeg" style="width:0.15in;height:0.15625in"
+alt="Fenêtres_secondaire" />) the user is attempting to drag the first
+secondary window. These pictograms highlight the area where the
+secondary window currently being dragged will be docked once it is
+released. The secondary windows can also be left free (undocked).
 
 All secondary windows can be grouped together in a single window docked
 to the main window and become accessible as tabs in this window.
@@ -927,7 +924,7 @@ selected in the Project window, all other tabs and windows are updated
 with the information concerning this component.
 
 When a component is executed, using the Execute Checked
-<img src="E:\Project\doc\English/media/image11.png"
+<img src="./media/image11.png"
 style="width:0.15253in;height:0.15625in" /> button on the main window’s
 toolbar, the Main window shows the numerical results of the component in
 question.
@@ -937,7 +934,7 @@ The Execute Message Log window shows the last execution notifications.
 The Export window shows all the variables that where selected for export
 (regardless of their dimension).
 
-## <img src="E:\Project\doc\English/media/image12.JPG"
+## <img src="./media/image12.JPG"
 style="width:1.72986in;height:2.35903in" />Project window
 
 The Project window’s toolbar is made up of two rows of buttons.
@@ -945,40 +942,40 @@ The Project window’s toolbar is made up of two rows of buttons.
 The first row contains buttons that allow the user to add various
 components to a project, they are:
 
-<img src="E:\Project\doc\English/media/image13.png"
+<img src="./media/image13.png"
 style="width:0.15625in;height:0.15625in" /> **Add** **Group**: group
 components into sub-projects.
 
-<img src="E:\Project\doc\English/media/image14.png"
+<img src="./media/image14.png"
 style="width:0.14863in;height:0.15625in" /> **Add Weather Updater:**
 create and update weather data project.
 
-<img src="E:\Project\doc\English/media/image15.png"
+<img src="./media/image15.png"
 style="width:0.16146in;height:0.15625in" /> **Add Weather Generation:**
 create weather for locations and generate hourly or daily weather from
 observation or stochastic disaggregation or a mix of both.
 
-<img src="E:\Project\doc\English/media/image16.png"
+<img src="./media/image16.png"
 style="width:0.16736in;height:0.14275in" /> **Add Model Execution:**
 execute models to transform weather into model-specific output (models
 are in fact external dll’s or exe’s). For example, the spruce budworm
 seasonality model transforms weather into spruce budworm life-stage
 development.
 
-<img src="E:\Project\doc\English/media/image17.png"
+<img src="./media/image17.png"
 style="width:0.14009in;height:0.15625in" /> **Add Analysis:** based on
 the output of another component (weather generation, model execution,
 etc.), this creates a subset of the results of this component and/or
 extracts information such as time transformations, events or statistics.
 
-![](E:\Project\doc\English/media/image18.png) **Add Function Analysis**:
-executes row calculations based on a formula.
+![](./media/image18.png) **Add Function Analysis**: executes row
+calculations based on a formula.
 
-<img src="E:\Project\doc\English/media/image19.png"
+<img src="./media/image19.png"
 style="width:0.14583in;height:0.15625in" /> **Add Merge**: merges
 several components of a group to create a single component.
 
-<img src="E:\Project\doc\English/media/image20.png"
+<img src="./media/image20.png"
 style="width:0.15137in;height:0.15625in" /> **Add** **Mapping**: adds a
 mapping component to a parent component (e.g. a weather generation,
 model execution, etc.). Performs spatial interpolations to create maps
@@ -1016,35 +1013,25 @@ row header (parent)”.
 <th colspan="10" style="text-align: center;"><strong>Child</strong></th>
 </tr>
 <tr>
-<th style="text-align: left;"><img
-src="E:\Project\doc\English/media/image13.png"
+<th style="text-align: left;"><img src="./media/image13.png"
 style="width:0.16736in;height:0.16736in" /></th>
-<th style="text-align: center;"><img
-src="E:\Project\doc\English/media/image14.png"
+<th style="text-align: center;"><img src="./media/image14.png"
 style="width:0.14863in;height:0.15625in" /></th>
-<th style="text-align: center;"><img
-src="E:\Project\doc\English/media/image15.png"
+<th style="text-align: center;"><img src="./media/image15.png"
 style="width:0.16146in;height:0.15625in" /></th>
-<th style="text-align: left;"><img
-src="E:\Project\doc\English/media/image16.png"
+<th style="text-align: left;"><img src="./media/image16.png"
 style="width:0.16736in;height:0.14275in" /></th>
-<th style="text-align: left;"><img
-src="E:\Project\doc\English/media/image17.png"
+<th style="text-align: left;"><img src="./media/image17.png"
 style="width:0.15005in;height:0.16736in" /></th>
-<th style="text-align: left;"><img
-src="E:\Project\doc\English/media/image21.png"
+<th style="text-align: left;"><img src="./media/image21.png"
 style="width:0.15214in;height:0.16736in" /></th>
-<th style="text-align: left;"><img
-src="E:\Project\doc\English/media/image22.png"
+<th style="text-align: left;"><img src="./media/image22.png"
 style="width:0.1791in;height:0.2in" /></th>
-<th style="text-align: left;"><img
-src="E:\Project\doc\English/media/image20.png"
+<th style="text-align: left;"><img src="./media/image20.png"
 style="width:0.16213in;height:0.16736in" /></th>
-<th style="text-align: left;"><img
-src="E:\Project\doc\English/media/image23.png"
+<th style="text-align: left;"><img src="./media/image23.png"
 style="width:0.16601in;height:0.15625in" /></th>
-<th style="text-align: left;"><img
-src="E:\Project\doc\English/media/image19.png"
+<th style="text-align: left;"><img src="./media/image19.png"
 style="width:0.1562in;height:0.16736in" /></th>
 </tr>
 </thead>
@@ -1053,8 +1040,7 @@ style="width:0.1562in;height:0.16736in" /></th>
 <td rowspan="10" style="text-align: center;"><blockquote>
 <p><strong>Parent</strong></p>
 </blockquote></td>
-<td style="text-align: left;"><img
-src="E:\Project\doc\English/media/image13.png"
+<td style="text-align: left;"><img src="./media/image13.png"
 style="width:0.16736in;height:0.16736in" /></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">Maybe*</td>
@@ -1068,8 +1054,7 @@ style="width:0.16736in;height:0.16736in" /></td>
 <td style="text-align: center;">Yes</td>
 </tr>
 <tr>
-<td style="text-align: left;"><img
-src="E:\Project\doc\English/media/image14.png"
+<td style="text-align: left;"><img src="./media/image14.png"
 style="width:0.14863in;height:0.15625in" /></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">No</td>
@@ -1083,8 +1068,7 @@ style="width:0.14863in;height:0.15625in" /></td>
 <td style="text-align: center;">Yes</td>
 </tr>
 <tr>
-<td style="text-align: left;"><img
-src="E:\Project\doc\English/media/image15.png"
+<td style="text-align: left;"><img src="./media/image15.png"
 style="width:0.16146in;height:0.15625in" /></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">No</td>
@@ -1098,8 +1082,7 @@ style="width:0.16146in;height:0.15625in" /></td>
 <td style="text-align: center;">Yes</td>
 </tr>
 <tr>
-<td style="text-align: left;"><img
-src="E:\Project\doc\English/media/image16.png"
+<td style="text-align: left;"><img src="./media/image16.png"
 style="width:0.16736in;height:0.14275in" /></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">No</td>
@@ -1113,8 +1096,7 @@ style="width:0.16736in;height:0.14275in" /></td>
 <td style="text-align: center;">Yes</td>
 </tr>
 <tr>
-<td style="text-align: left;"><img
-src="E:\Project\doc\English/media/image17.png"
+<td style="text-align: left;"><img src="./media/image17.png"
 style="width:0.15005in;height:0.16736in" /></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">No</td>
@@ -1128,8 +1110,7 @@ style="width:0.15005in;height:0.16736in" /></td>
 <td style="text-align: center;">Yes</td>
 </tr>
 <tr>
-<td style="text-align: left;"><img
-src="E:\Project\doc\English/media/image21.png"
+<td style="text-align: left;"><img src="./media/image21.png"
 style="width:0.15214in;height:0.16736in" /></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">No</td>
@@ -1143,8 +1124,7 @@ style="width:0.15214in;height:0.16736in" /></td>
 <td style="text-align: center;">Yes</td>
 </tr>
 <tr>
-<td style="text-align: left;"><img
-src="E:\Project\doc\English/media/image22.png"
+<td style="text-align: left;"><img src="./media/image22.png"
 style="width:0.1791in;height:0.2in" /></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">No</td>
@@ -1158,8 +1138,7 @@ style="width:0.1791in;height:0.2in" /></td>
 <td style="text-align: center;">Yes</td>
 </tr>
 <tr>
-<td style="text-align: left;"><img
-src="E:\Project\doc\English/media/image20.png"
+<td style="text-align: left;"><img src="./media/image20.png"
 style="width:0.16213in;height:0.16736in" /></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">No</td>
@@ -1173,8 +1152,7 @@ style="width:0.16213in;height:0.16736in" /></td>
 <td style="text-align: center;">Yes</td>
 </tr>
 <tr>
-<td style="text-align: left;"><img
-src="E:\Project\doc\English/media/image23.png"
+<td style="text-align: left;"><img src="./media/image23.png"
 style="width:0.16601in;height:0.15625in" /></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">No</td>
@@ -1188,8 +1166,7 @@ style="width:0.16601in;height:0.15625in" /></td>
 <td style="text-align: center;">Yes</td>
 </tr>
 <tr>
-<td style="text-align: left;"><img
-src="E:\Project\doc\English/media/image19.png"
+<td style="text-align: left;"><img src="./media/image19.png"
 style="width:0.1562in;height:0.16736in" /></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">No</td>
@@ -1205,7 +1182,7 @@ style="width:0.1562in;height:0.16736in" /></td>
 </tbody>
 </table>
 
-\* Because a group <img src="E:\Project\doc\English/media/image13.png"
+\* Because a group <img src="./media/image13.png"
 style="width:0.15625in;height:0.15625in" /> automatically takes on the
 type of its parent component, the Maybe in the first row of the table
 indicates that it might or might not be possible to add a certain type
@@ -1213,27 +1190,26 @@ of component to a group. The user must always keep in mind that it is
 possible to add a component to a group only if it is possible to add
 this same component to its parent.
 
-For example, if a group
-<img src="E:\Project\doc\English/media/image13.png"
+For example, if a group <img src="./media/image13.png"
 style="width:0.15625in;height:0.15625in" /> child is added to an
-analysis <img src="E:\Project\doc\English/media/image17.png"
+analysis <img src="./media/image17.png"
 style="width:0.14009in;height:0.15625in" /> parent, it is still possible
-to add a group <img src="E:\Project\doc\English/media/image13.png"
+to add a group <img src="./media/image13.png"
 style="width:0.15625in;height:0.15625in" />, a model execution
-<img src="E:\Project\doc\English/media/image16.png"
+<img src="./media/image16.png"
 style="width:0.16736in;height:0.14275in" />, an analysis
-<img src="E:\Project\doc\English/media/image17.png"
+<img src="./media/image17.png"
 style="width:0.14009in;height:0.15625in" />, a function analysis
-<img src="E:\Project\doc\English/media/image21.png"
+<img src="./media/image21.png"
 style="width:0.14205in;height:0.15625in" /> or a mapping
-<img src="E:\Project\doc\English/media/image20.png"
+<img src="./media/image20.png"
 style="width:0.15137in;height:0.15625in" /> to this group. However, it
 is no longer possible to add a Weather
-updater<img src="E:\Project\doc\English/media/image14.png"
+updater<img src="./media/image14.png"
 style="width:0.14863in;height:0.15625in" />, a Weather generation
-<img src="E:\Project\doc\English/media/image15.png"
+<img src="./media/image15.png"
 style="width:0.16146in;height:0.15625in" /> or an input weather
-analysis<img src="E:\Project\doc\English/media/image22.png"
+analysis<img src="./media/image22.png"
 style="width:0.18611in;height:0.14912in" />.
 
 It is easy to recognise when certain types of components cannot be added
@@ -1244,39 +1220,38 @@ component.
 The second row of the Project window’s toolbar contains the following
 buttons:
 
-<img src="E:\Project\doc\English/media/image23.png"
+<img src="./media/image23.png"
 style="width:0.16601in;height:0.15625in" /> **Add** **Import File**:
 imports data from an external .csv file.
 
-![](E:\Project\doc\English/media/image24.png) **Add Input Weather
-Analysis**: can only be performed on a Weather Generation, and is used
-to examine weather information.
+![](./media/image24.png) **Add Input Weather Analysis**: can only be
+performed on a Weather Generation, and is used to examine weather
+information.
 
-![](E:\Project\doc\English/media/image25.png) **Add Dispersal:**
-simulate the dispersal of insects by the wind.
+![](./media/image25.png) **Add Dispersal:** simulate the dispersal of
+insects by the wind.
 
-![](E:\Project\doc\English/media/image26.png) **Add script:** to run a R
-script.
+![](./media/image26.png) **Add script:** to run a R script.
 
-![](E:\Project\doc\English/media/image27.png) **Copy Export:** copy
-export to an other directory or an FTP site.
+![](./media/image27.png) **Copy Export:** copy export to an other
+directory or an FTP site.
 
-![](E:\Project\doc\English/media/image2.png) **Add model calibration:**
-calibrate parameters of external model.
+![](./media/image2.png) **Add model calibration:** calibrate parameters
+of external model.
 
-<img src="E:\Project\doc\English/media/image28.png"
+<img src="./media/image28.png"
 style="width:0.14521in;height:0.14053in" /> **Add curve calibration:**
 calibrate, development rate, survival, and fecundity function.
 
-<img src="E:\Project\doc\English/media/image29.png"
+<img src="./media/image29.png"
 style="width:0.13731in;height:0.15625in" /> **Expand All**: expand all
 sub-components (children) of a parent component.
 
-<img src="E:\Project\doc\English/media/image30.png"
+<img src="./media/image30.png"
 style="width:0.15625in;height:0.15625in" /> **Collapse All**: collapse
 all sub-components (children) of a parent component.
 
-<img src="E:\Project\doc\English/media/image31.png"
+<img src="./media/image31.png"
 style="width:0.16493in;height:0.15625in" /> **Remove**: remove current
 (highlighted) component and all of its sub-components (children) from
 the project.
@@ -1302,8 +1277,7 @@ For example, if a project file is named DemoBioSIM.biox, the directory
 name in which it is stored should be “DemoBioSIM”. In this case, the
 directory structure would be as follows:
 
-<img src="E:\Project\doc\English/media/image32.JPG"
-style="width:2.925in;height:3.08958in" />
+<img src="./media/image32.JPG" style="width:2.925in;height:3.08958in" />
 
 External data files
 
@@ -1390,8 +1364,7 @@ Whether in Normals or in Observations mode, BioSIM functions in much the
 same way (only the weather databases used to provide models with input
 change).
 
-<img src="E:\Project\doc\English/media/image33.png"
-style="width:3.6in;height:1.725in" />
+<img src="./media/image33.png" style="width:3.6in;height:1.725in" />
 
 For each model run, BioSIM assembles an input weather regime consisting
 of a daily/hourly time series of weather variables. Depending on the
@@ -1435,7 +1408,7 @@ of its profound effect on temperature and precipitation (for
 temperature, a 100 km difference in latitude is roughly equivalent to
 0.1 km in elevation):
 
-![](E:\Project\doc\English/media/image34.wmf)
+![](./media/image34.wmf)
 
 The number of stations of each type (Normals and observation) matched
 with each location can be set by the user (BioSIM recommends 4-8). The
@@ -1478,8 +1451,7 @@ continental gradient.
 
 There are four zones with different default continental gradients:
 
-<img src="E:\Project\doc\English/media/image35.jpeg"
-style="width:6.59514in;height:3.3981in"
+<img src="./media/image35.jpeg" style="width:6.59514in;height:3.3981in"
 alt="C:\Users\rstamant\AppData\Local\Microsoft\Windows\Temporary Internet Files\Content.Word\StationMeteo.jpg" />
 
 ### Correction for slope and aspect
@@ -1534,17 +1506,16 @@ precipitation generation from monthly normals by BioSIM are given in
 ### Generation of daily relative humidity and dew point from monthly normals
 
 Relative humidity normals in BioSIM are 12 monthly averages
-![](E:\Project\doc\English/media/image36.wmf) (*r* is daily relative
-humidity/100, with 0 ≤ *r *≤ 1) and 12 monthly
-![](E:\Project\doc\English/media/image37.wmf)(standard deviations of
-*r*). Daily stochastic values of *r* are generated using the Beta
+![](./media/image36.wmf) (*r* is daily relative humidity/100, with
+0 ≤ *r *≤ 1) and 12 monthly ![](./media/image37.wmf)(standard deviations
+of *r*). Daily stochastic values of *r* are generated using the Beta
 distribution:
 
-![](E:\Project\doc\English/media/image38.wmf) \[1\]
+![](./media/image38.wmf) \[1\]
 
 where
 
-![](E:\Project\doc\English/media/image39.wmf) \[2\]
+![](./media/image39.wmf) \[2\]
 
 The physics for dew point calculations were taken from Whiteman, CD
 (2000) Mountain meteorology: Fundamentals and applications. Oxford
@@ -1552,7 +1523,7 @@ University Press, NY. P 302-305. After a few simple algebraic
 transformations from fundamental thermodynamics, dew point (temperature
 in ºC) is given by:
 
-![](E:\Project\doc\English/media/image40.wmf) \[3\]
+![](./media/image40.wmf) \[3\]
 
 where *T* is air temperature (ºC), R<sub>v</sub> = 461 J/ºK/kg is the
 gas constant of water vapor, L = 2.5×10<sup>6</sup> J/kg is the latent
@@ -1562,13 +1533,12 @@ ice), and *r* is relative humidity/100 as defined above.
 ### Generation of daily wind speed from monthly normals
 
 Wind speed normals in BioSIM are 12 monthly averages
-![](E:\Project\doc\English/media/image41.wmf) and standard deviations
-![](E:\Project\doc\English/media/image42.wmf) of
-![](E:\Project\doc\English/media/image43.wmf)=ln(daily mean wind speed,
-in km/h). Stochastic daily wind speed values *w* (km/h) are generated at
-random from the log-normal distribution:
+![](./media/image41.wmf) and standard deviations
+![](./media/image42.wmf) of ![](./media/image43.wmf)=ln(daily mean wind
+speed, in km/h). Stochastic daily wind speed values *w* (km/h) are
+generated at random from the log-normal distribution:
 
-> ![](E:\Project\doc\English/media/image44.wmf) \[4\]
+> ![](./media/image44.wmf) \[4\]
 
 ### Generation of snowfall and snow water equivalent
 
@@ -1580,9 +1550,9 @@ America (between -180° and -50°E), the temperatures at which
 precipitation falls as snow and at which snow melts are functions of
 longitude:
 
-![](E:\Project\doc\English/media/image45.wmf) \[5\]
+![](./media/image45.wmf) \[5\]
 
-![](E:\Project\doc\English/media/image46.wmf) \[6\]
+![](./media/image46.wmf) \[6\]
 
 (longitude expressed in decimal degrees East, negative in the western
 hemisphere, positive in the eastern hemisphere). For any point outside
@@ -1652,40 +1622,36 @@ appear in the corresponding directory list.
 
 ### Consulting and modifying linked data
 
-<img src="E:\Project\doc\English/media/image47.jpeg"
+<img src="./media/image47.jpeg"
 style="width:2.61042in;height:3.35833in" />In the Linked Data Manager’s
 dialog each tab is used to select the type of data the user wants to
 consult or modify: Normals
-<img src="E:\Project\doc\English/media/image48.jpeg"
-style="width:0.15625in;height:0.15625in"
+<img src="./media/image48.jpeg" style="width:0.15625in;height:0.15625in"
 alt="Bases_de_données_normales" />, Daily data
-<img src="E:\Project\doc\English/media/image49.jpeg"
-style="width:0.15625in;height:0.15625in"
+<img src="./media/image49.jpeg" style="width:0.15625in;height:0.15625in"
 alt="Bases_de_données_quotidiennes" />,Hourly data
-<img src="E:\Project\doc\English/media/image50.png"
+<img src="./media/image50.png"
 style="width:0.15346in;height:0.15625in" />,Gribs files
-<img src="E:\Project\doc\English/media/image51.png"
+<img src="./media/image51.png"
 style="width:0.15625in;height:0.15625in" />, Input maps (DEMs)
-<img src="E:\Project\doc\English/media/image52.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cartes_d&#39;intrans" />,
-Models <img src="E:\Project\doc\English/media/image53.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Modèles" />, Weather
-updater <img src="E:\Project\doc\English/media/image54.png"
+<img src="./media/image52.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cartes_d&#39;intrans" />, Models
+<img src="./media/image53.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Modèles" />, Weather updater <img src="./media/image54.png"
 style="width:0.1533in;height:0.15625in" />, or Scripts
-<img src="E:\Project\doc\English/media/image55.png"
+<img src="./media/image55.png"
 style="width:0.15057in;height:0.15625in" /> .
 
 The main list field of each tab lists all the files (databases) found
 for the requested type of data. If the file the user is searching for
 does not appear in the appropriate list, it must either be linked
-(<img src="E:\Project\doc\English/media/image56.jpeg"
-style="width:0.17361in;height:0.15in" alt="Link_A_Database" />) into the
-Linked Data Manager, or copied into a directory that is already linked
-to BioSIM.
+(<img src="./media/image56.jpeg" style="width:0.17361in;height:0.15in"
+alt="Link_A_Database" />) into the Linked Data Manager, or copied into a
+directory that is already linked to BioSIM.
 
 The user can change the Weather or Input Maps (DEMs) directories that
 are linked to BioSIM via the *Directories* page of the Options dialog
-(<img src="E:\Project\doc\English/media/image57.png"
+(<img src="./media/image57.png"
 style="width:0.19653in;height:0.17917in" />).
 
 The read-only field at the bottom of the Linked Data Manager dialog
@@ -1693,7 +1659,7 @@ always shows the full name and path of the selected file (database).
 
 1.  Linked Data Manager, Normals Databases page
 
-<img src="E:\Project\doc\English/media/image58.JPG"
+<img src="./media/image58.JPG"
 style="width:2.75556in;height:2.90556in" />
 
 In BioSIM, normals are long-term monthly statistics calculated over
@@ -1710,19 +1676,16 @@ field. The project's \Weather\\ subdirectory is always searched first.
 
 Buttons specific to the *Normals Databases* page are as follows:
 
-<img src="E:\Project\doc\English/media/image59.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Modèles_Edit" /> Edit:
-When a database is selected (highlighted) in the list field, clicking on
-the Edit button opens this database in the Normals Database Editor
-application.
+<img src="./media/image59.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Modèles_Edit" /> Edit: When a database is selected (highlighted) in
+the list field, clicking on the Edit button opens this database in the
+Normals Database Editor application.
 
-<img src="E:\Project\doc\English/media/image56.jpeg"
-style="width:0.17917in;height:0.15625in"
+<img src="./media/image56.jpeg" style="width:0.17917in;height:0.15625in"
 alt="Lier_une_base_de_données" /> Link a New File: Add the directory in
 which the new file is located to the directory list.
 
-<img src="E:\Project\doc\English/media/image60.jpeg"
-style="width:0.16736in;height:0.15625in"
+<img src="./media/image60.jpeg" style="width:0.16736in;height:0.15625in"
 alt="Ouvrir_le_dialogue_d&#39;options" /> Open Options dialog: Opens the
 Options dialog on the *Directories* page in which the user can add and
 remove links to various directories or simply see the paths to them.
@@ -1732,7 +1695,7 @@ the “Normals Data and Normals Data Editor” document.
 
 ### Linked Data Manager, Daily/Hourly Databases page
 
-<img src="E:\Project\doc\English/media/image61.JPG"
+<img src="./media/image61.JPG"
 style="width:2.75556in;height:2.78125in" />
 
 Daily/Hourly databases are used to run BioSIM in the “real world’’,
@@ -1755,27 +1718,25 @@ specific location (or “station”).
 
 Buttons specific to the *Daily/Hourly Databases* page are as follows:
 
-<img src="E:\Project\doc\English/media/image62.jpeg"
-style="width:0.16736in;height:0.15in" alt="Nouveau" /> New: Create a new
-database. When the user creates a new database, BioSIM asks for the
-location in which to place the new database. This location can either be
-the current project's \Weather\\ subdirectory or a linked global
-directory. Next, BioSIM asks for the name of the new database. Usually
-the name must be meaningful. As a rule, the area and period (e.g.
-UtahArea_1921-2001) are used to name Databases.
+<img src="./media/image62.jpeg" style="width:0.16736in;height:0.15in"
+alt="Nouveau" /> New: Create a new database. When the user creates a new
+database, BioSIM asks for the location in which to place the new
+database. This location can either be the current project's \Weather\\
+subdirectory or a linked global directory. Next, BioSIM asks for the
+name of the new database. Usually the name must be meaningful. As a
+rule, the area and period (e.g. UtahArea_1921-2001) are used to name
+Databases.
 
-<img src="E:\Project\doc\English/media/image63.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Éditer" /> Edit: When a
-database is selected (highlighted) in the list field, clicking on the
-Edit button opens this database in the Database Editor application.
+<img src="./media/image63.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Éditer" /> Edit: When a database is selected (highlighted) in the
+list field, clicking on the Edit button opens this database in the
+Database Editor application.
 
-<img src="E:\Project\doc\English/media/image56.jpeg"
-style="width:0.17917in;height:0.15625in"
+<img src="./media/image56.jpeg" style="width:0.17917in;height:0.15625in"
 alt="Lier_une_base_de_données" /> Link a New File: Add the directory in
 which the new file is located to the directory list.
 
-<img src="E:\Project\doc\English/media/image60.jpeg"
-style="width:0.16736in;height:0.15625in"
+<img src="./media/image60.jpeg" style="width:0.16736in;height:0.15625in"
 alt="Ouvrir_le_dialogue_d&#39;options" /> Open Options dialog: Opens the
 Options dialog on the *Directories* page in which the user can add and
 remove links to various directories or simply see the paths to them.
@@ -1785,7 +1746,7 @@ For additional details on Daily databases in BioSIM please refer to the
 
 ### Linked Data Manager, Gribs Files page
 
-<img src="E:\Project\doc\English/media/image64.JPG"
+<img src="./media/image64.JPG"
 style="width:2.75486in;height:2.94306in" />
 
 Gribs Files are used to run BioSIM from gridded meteorological data.
@@ -1797,20 +1758,18 @@ Linked Data Manager’s *Daily Databases* page list field. The project's
 
 Buttons specific to the *Gribs* page are as follows:
 
-<img src="E:\Project\doc\English/media/image56.jpeg"
-style="width:0.17917in;height:0.15625in"
+<img src="./media/image56.jpeg" style="width:0.17917in;height:0.15625in"
 alt="Lier_une_base_de_données" /> Link a New File: Add the directory in
 which the new file is located to the directory list.
 
-<img src="E:\Project\doc\English/media/image60.jpeg"
-style="width:0.16736in;height:0.15625in"
+<img src="./media/image60.jpeg" style="width:0.16736in;height:0.15625in"
 alt="Ouvrir_le_dialogue_d&#39;options" /> Open Options dialog: Opens the
 Options dialog on the *Directories* page in which the user can add and
 remove links to various directories or simply see the paths to them.
 
 ### Linked Data Manager, Maps Files page
 
-<img src="E:\Project\doc\English/media/image65.JPG"
+<img src="./media/image65.JPG"
 style="width:2.84236in;height:2.75556in" />
 
 In BioSIM, input maps (DEMs) are used in two different tasks: to
@@ -1824,25 +1783,23 @@ project's \MapInput\\ subdirectory is always searched first.
 
 Buttons specific to the *Input Maps (DEMs)* page are as follows:
 
-<img src="E:\Project\doc\English/media/image66.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Envoyer_vers_ShowMap" /> Send
-to ShowMap: Opens the ShowMap application and displays the map selected
-(highlighted) in the list field.
+<img src="./media/image66.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Envoyer_vers_ShowMap" /> Send to ShowMap: Opens the ShowMap
+application and displays the map selected (highlighted) in the list
+field.
 
-<img src="E:\Project\doc\English/media/image67.jpeg"
-style="width:0.16736in;height:0.15625in"
+<img src="./media/image67.jpeg" style="width:0.16736in;height:0.15625in"
 alt="Afficher_l&#39;information" /> Show Information: Displays the
 selected map’s detailed information in a text editor (can be specified
 by the user, e.g. Notepad).
 
-<img src="E:\Project\doc\English/media/image56.jpeg"
-style="width:0.17917in;height:0.15625in"
+<img src="./media/image56.jpeg" style="width:0.17917in;height:0.15625in"
 alt="Lier_une_base_de_données" /> Link a New File: Add the directory in
 which the new file is located to the linked directories list. If the
 extension of the new map is not in the extension list, then the
 extension is automatically added.
 
-<img src="E:\Project\doc\English/media/image57.png"
+<img src="./media/image57.png"
 style="width:0.19653in;height:0.17917in" /> Open Options dialog: Opens
 the Options dialog on the *Directories* page in which the user can add
 and remove links to various directories or simply see the paths to them.
@@ -1861,7 +1818,7 @@ output maps in the .tif format.
 
 ### Linked Data Manager, Models page
 
-<img src="E:\Project\doc\English/media/image68.JPG"
+<img src="./media/image68.JPG"
 style="width:3.12222in;height:3.15139in" />The Models page lists the
 various models available for model execution; they are automatically
 stored in the software’s \Models\\ subdirectory when BioSIM is
@@ -1875,22 +1832,19 @@ Often the model also comes with documentation in the form of a .pdf
 file. This file should also be copied into the …\BioSIM\models\\
 subdirectory.
 
-<img src="E:\Project\doc\English/media/image62.jpeg"
-style="width:0.16736in;height:0.15625in" alt="New_" /> New: Create a new
-model interface to link the corresponding executable file (.exe or .dll)
-to BioSIM.
+<img src="./media/image62.jpeg" style="width:0.16736in;height:0.15625in"
+alt="New_" /> New: Create a new model interface to link the
+corresponding executable file (.exe or .dll) to BioSIM.
 
-<img src="E:\Project\doc\English/media/image69.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Delete_icon" /> Delete:
-Delete a selected model interface.
+<img src="./media/image69.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Delete_icon" /> Delete: Delete a selected model interface.
 
-<img src="E:\Project\doc\English/media/image63.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Edit" /> Edit: Edit a
-selected model interface through the Model Editor dialog.
+<img src="./media/image63.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Edit" /> Edit: Edit a selected model interface through the Model
+Editor dialog.
 
-<img src="E:\Project\doc\English/media/image70.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Copy_icon" /> Copy: Copy a
-selected model interface.
+<img src="./media/image70.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Copy_icon" /> Copy: Copy a selected model interface.
 
 Additional models may be developed and added by the user. For
 instructions on how to proceed, please refer to the “Models and Model
@@ -1898,7 +1852,7 @@ Editor” document.
 
 ### Linked Data Manager, Weather Updater page
 
-<img src="E:\Project\doc\English/media/image71.JPG"
+<img src="./media/image71.JPG"
 style="width:3.12153in;height:3.29236in" />The Weather Updater page
 lists the various Weather Updater tasks available by default in BioSIM,
 but a new weather updater task can be added.
@@ -1907,25 +1861,21 @@ All weather updater tasks (.Update) located in the update directories
 (in the project’s \Update\\ subdirectory) are listed in the Linked Data
 Manager’s weather updater page list field.
 
-<img src="E:\Project\doc\English/media/image62.jpeg"
-style="width:0.16736in;height:0.15625in" alt="New_" /> New: Create a new
-weather updater.
+<img src="./media/image62.jpeg" style="width:0.16736in;height:0.15625in"
+alt="New_" /> New: Create a new weather updater.
 
-<img src="E:\Project\doc\English/media/image69.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Delete_icon" /> Delete:
-Delete a selected weather updater.
+<img src="./media/image69.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Delete_icon" /> Delete: Delete a selected weather updater.
 
-<img src="E:\Project\doc\English/media/image63.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Edit" /> Edit: Edit a
-selected weather updater.
+<img src="./media/image63.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Edit" /> Edit: Edit a selected weather updater.
 
-<img src="E:\Project\doc\English/media/image70.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Copy_icon" /> Copy: Copy a
-selected weather updater.
+<img src="./media/image70.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Copy_icon" /> Copy: Copy a selected weather updater.
 
 ### Linked Data Manager, Scripts page
 
-<img src="E:\Project\doc\English/media/image72.JPG"
+<img src="./media/image72.JPG"
 style="width:3.0875in;height:3.21667in" />The Script page helps manage
 script files (e.g R script file)
 
@@ -1933,26 +1883,21 @@ All Scripts located in the script directories (in the project’s
 \script\\ subdirectory) are listed in the Linked Data Manager’s *script*
 page list field.
 
-![](E:\Project\doc\English/media/image73.jpeg) New: Create a new script
-file.
+![](./media/image73.jpeg) New: Create a new script file.
 
-![](E:\Project\doc\English/media/image74.jpeg) Delete: Delete a selected
-script file.
+![](./media/image74.jpeg) Delete: Delete a selected script file.
 
-<img src="E:\Project\doc\English/media/image63.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Edit" /> Edit: Edit a
-selected script file.
+<img src="./media/image63.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Edit" /> Edit: Edit a selected script file.
 
-<img src="E:\Project\doc\English/media/image70.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Copy_icon" /> Copy: Copy a
-selected script file.
+<img src="./media/image70.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Copy_icon" /> Copy: Copy a selected script file.
 
-# <img src="E:\Project\doc\English/media/image75.JPG"
+# <img src="./media/image75.JPG"
 style="width:1.78027in;height:1.66319in" />Groups of Components
 
 In the Project window, select the “Project” folder icon and then click
-the Add Group button
-<img src="E:\Project\doc\English/media/image76.jpeg"
+the Add Group button <img src="./media/image76.jpeg"
 style="width:0.15139in;height:0.15139in" /> on the first row of the
 Project window’s toolbar, or select \[Project\] and then \[Add Group\]
 from the menu bar. This will add a group to the “Project”.
@@ -1965,10 +1910,10 @@ Weather Generation.
 
 ## Weather Generation Editor
 
-<img src="E:\Project\doc\English/media/image77.JPG"
+<img src="./media/image77.JPG"
 style="width:3.08333in;height:2.14583in" />Select the group you just
 created or the “Project” folder icon and click the Add Weather
-Generation button <img src="E:\Project\doc\English/media/image78.jpg"
+Generation button <img src="./media/image78.jpg"
 style="width:0.15625in;height:0.15625in" /> on the first row of the
 Project window’s toolbar, or select \[Project\] and then \[Add Weather
 Generation\] from the menu bar.
@@ -1990,7 +1935,7 @@ existing location lists in the \Loc\\ subdirectory of the current
 project.
 
 A new list can be created (or an existing list can be edited) by
-clicking on the <img src="E:\Project\doc\English/media/image79.jpg"
+clicking on the <img src="./media/image79.jpg"
 style="width:0.15139in;height:0.15139in" /> button to the far right of
 the field. This opens two dialogs; the Locations File Editor and the
 Location List Editor. Once a new location list has been created it
@@ -2004,8 +1949,7 @@ values can be the default ones or a user-defined set, saved in the
 project's \Model Input\\ subdirectory.
 
 To specify a new set of parameter values, or to edit an existing set,
-the user must click on the
-<img src="E:\Project\doc\English/media/image80.jpg"
+the user must click on the <img src="./media/image80.jpg"
 style="width:0.15139in;height:0.15139in" /> button to the far right of
 the field. This opens two dialogs; the Weather Generator Input Manager
 and the Weather Generator (WG) Parameters. Once a new weather input file
@@ -2040,7 +1984,7 @@ the variability between runs is variability of Normals disaggregation.
 As a general rule, the relationship between inter-run variability and
 the variability of an output variable can be estimated with:
 
-![](E:\Project\doc\English/media/image81.wmf)
+![](./media/image81.wmf)
 
 where *D<sub>r</sub>* is the inter-run standard deviation and
 *D<sub>v</sub>* is the standard deviation of the output variable. A
@@ -2083,10 +2027,9 @@ preliminary simulation may be useful to obtain an estimate of
 > If there are any additional columns added to the regular seven, they
 > are handled collectively as “Site Specific Information” in exports by
 > BioSIM if the “Site Specific Information” checkbox is checked
-> <img src="E:\Project\doc\English/media/image82.jpeg"
-> style="width:0.15in;height:0.15in" alt="Cocher" /> in the Export
-> window. It is not possible to select a subset of these “Other”
-> variables for export.
+> <img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+> alt="Cocher" /> in the Export window. It is not possible to select a
+> subset of these “Other” variables for export.
 >
 > The five compulsory columns of a BioSIM location list file
 > (KeyID,Name, Latitude, Longitude and Elevation) must never contain
@@ -2138,7 +2081,7 @@ preliminary simulation may be useful to obtain an estimate of
 >
 > In BioSIM, Location lists must contain point elevations. If these
 > elevations are not known, they can be extracted from a DEM using the
-> Extract tool <img src="E:\Project\doc\English/media/image83.png"
+> Extract tool <img src="./media/image83.png"
 > style="width:0.19584in;height:0.17803in" /> in the location list
 > editor.
 >
@@ -2150,7 +2093,7 @@ preliminary simulation may be useful to obtain an estimate of
 > not take these attributes into account when it runs a weather
 > generation. If the user does not have slope and aspect values in a
 > location list but wants to use them in a weather generation, the
-> Extract tool <img src="E:\Project\doc\English/media/image83.png"
+> Extract tool <img src="./media/image83.png"
 > style="width:0.19584in;height:0.17803in" /> in the location list
 > editor can extract this information from a DEM. Cells with unknown
 > Slope and Aspect values can be filled with 0’s meaning they are
@@ -2169,7 +2112,7 @@ preliminary simulation may be useful to obtain an estimate of
 
 ### Location File Manager dialog
 
-> <img src="E:\Project\doc\English/media/image84.JPG"
+> <img src="./media/image84.JPG"
 > style="width:2.55139in;height:1.96736in" />
 >
 > The Location File Manager dialog can be used to add, delete and edit
@@ -2178,64 +2121,60 @@ preliminary simulation may be useful to obtain an estimate of
 >
 > Buttons and fields in this dialog are as follows:
 >
-> <img src="E:\Project\doc\English/media/image62.jpeg"
-> style="width:0.16736in;height:0.15in" alt="New_button_icon" /> New:
-> Create a new Location list file that can be edited in the Location
-> List Editor dialog.
+> <img src="./media/image62.jpeg" style="width:0.16736in;height:0.15in"
+> alt="New_button_icon" /> New: Create a new Location list file that can
+> be edited in the Location List Editor dialog.
 >
-> <img src="E:\Project\doc\English/media/image69.jpeg"
-> style="width:0.16736in;height:0.15in" alt="Delete_button_icon" /> Delete:
-> Delete a selected Location list file.
+> <img src="./media/image69.jpeg" style="width:0.16736in;height:0.15in"
+> alt="Delete_button_icon" /> Delete: Delete a selected Location list
+> file.
 >
-> <img src="E:\Project\doc\English/media/image63.jpeg"
-> style="width:0.16736in;height:0.15in" alt="Edit_button_icon" /> Edit:
-> Send a selected Location list file to a text editor.
+> <img src="./media/image63.jpeg" style="width:0.16736in;height:0.15in"
+> alt="Edit_button_icon" /> Edit: Send a selected Location list file to
+> a text editor.
 >
-> <img src="E:\Project\doc\English/media/image70.jpeg"
-> style="width:0.16736in;height:0.15in" alt="Copy_button_icon" /> Copy:
-> Copy a selected Location list file.
+> <img src="./media/image70.jpeg" style="width:0.16736in;height:0.15in"
+> alt="Copy_button_icon" /> Copy: Copy a selected Location list file.
 >
-> <img src="E:\Project\doc\English/media/image85.png"
-> style="width:0.16736in;height:0.15in" alt="Send_to_ShowMap_button" />
-> Send to ShowMap: Sends a selected location list to the ShowMap
-> software where the locations can be viewed as points on a map.
+> <img src="./media/image85.png" style="width:0.16736in;height:0.15in"
+> alt="Send_to_ShowMap_button" /> Send to ShowMap: Sends a selected
+> location list to the ShowMap software where the locations can be
+> viewed as points on a map.
 >
-> <img src="E:\Project\doc\English/media/image86.png"
-> style="width:0.16736in;height:0.15in" alt="Send_to_Excel_button" />
-> Send to Spreadsheet: Sends a selected Location list file to the
-> spreadsheet software the user previously specified in the *Links* page
-> of the Options dialog.
+> <img src="./media/image86.png" style="width:0.16736in;height:0.15in"
+> alt="Send_to_Excel_button" /> Send to Spreadsheet: Sends a selected
+> Location list file to the spreadsheet software the user previously
+> specified in the *Links* page of the Options dialog.
 >
 > **F2** key: Rename a selected Location list file.
 >
-> The browse button <img src="E:\Project\doc\English/media/image87.jpeg"
-> style="width:0.28889in;height:0.15in" alt="Browse_button" /> to the
-> right of the read-only field at the bottom of the dialog opens the
-> Windows Explorer and allows the user direct access to the project's
-> \Loc\\ subdirectory into which Location lists can be added, renamed
-> and deleted.
+> The browse button
+> <img src="./media/image87.jpeg" style="width:0.28889in;height:0.15in"
+> alt="Browse_button" /> to the right of the read-only field at the
+> bottom of the dialog opens the Windows Explorer and allows the user
+> direct access to the project's \Loc\\ subdirectory into which Location
+> lists can be added, renamed and deleted.
 >
 > All Location lists created using these two dialogs are saved into the
 > project's \Loc\\ subdirectory when the user clicks the
-> <img src="E:\Project\doc\English/media/image88.jpeg"
-> style="width:0.50278in;height:0.15625in" alt="OK" /> button.
+> <img src="./media/image88.jpeg" style="width:0.50278in;height:0.15625in"
+> alt="OK" /> button.
 
 ### Location List Editor dialog
 
-> <img src="E:\Project\doc\English/media/image89.JPG"
+> <img src="./media/image89.JPG"
 > style="width:3.14375in;height:1.24538in" />The Location List Editor
 > dialog is used to generate, edit or view a locations list in which the
 > user can add an unlimited number of specific locations.
 >
 > Buttons in the dialog’s toolbar are as follows:
 >
-> <img src="E:\Project\doc\English/media/image90.jpg"
+> <img src="./media/image90.jpg"
 > style="width:0.15625in;height:0.15625in" /> **Add point**: Add a
 > location to the location list.
 >
-> <img src="E:\Project\doc\English/media/image91.png"
-> style="width:0.155in;height:0.15in" /> **Remove point**: Remove a
-> location from the location list.
+> <img src="./media/image91.png" style="width:0.155in;height:0.15in" />
+> **Remove point**: Remove a location from the location list.
 
 - **Generate points**: Generate locations from weather stations or a
   DEM. Opens the Location Generator dialog.
@@ -2245,22 +2184,21 @@ preliminary simulation may be useful to obtain an estimate of
 > Generator dialog are added to the current list (it is not
 > overwritten).
 >
-> <img src="E:\Project\doc\English/media/image92.PNG"
+> <img src="./media/image92.PNG"
 > style="width:0.16667in;height:0.18056in" /> **Site Specific
 > Extraction:** extract elevation, slope aspect and distance-to-shore.
 >
-> <img src="E:\Project\doc\English/media/image93.PNG"
+> <img src="./media/image93.PNG"
 > style="width:0.16113in;height:0.15625in" /> **Show in decimal
 > degrees**: Show location coordinates in decimal degrees (DD).
 >
-> <img src="E:\Project\doc\English/media/image94.PNG"
+> <img src="./media/image94.PNG"
 > style="width:0.15137in;height:0.15625in" /> **Show in degrees minutes
 > seconds**: Show location coordinates in degrees minutes seconds (DMS).
 
 ### Location Generator dialog
 
-> <img src="E:\Project\doc\English/media/image95.jpeg"
-> style="width:2.63194in;height:3.75208in"
+> <img src="./media/image95.jpeg" style="width:2.63194in;height:3.75208in"
 > alt="1_Location_Generator_dialog_Ex3" />
 >
 > **Generate from** field: BioSIM can generate location lists from two
@@ -2280,9 +2218,8 @@ preliminary simulation may be useful to obtain an estimate of
 >
 > The *Input Maps* page of the Linked Data Manager dialog can be used to
 > link new maps to BioSIM (accessed with the browse button
-> <img src="E:\Project\doc\English/media/image87.jpeg"
-> style="width:0.28889in;height:0.15in" alt="Browse_button" /> to the
-> right of the **DEM** field).
+> <img src="./media/image87.jpeg" style="width:0.28889in;height:0.15in"
+> alt="Browse_button" /> to the right of the **DEM** field).
 >
 > **Number of points** field: Any number of points can be specified.
 > Note that for adequate map generation, it is recommended to have n \>
@@ -2322,40 +2259,38 @@ preliminary simulation may be useful to obtain an estimate of
 > a recommended setting.
 >
 > **Extract extreme** checkbox
-> <img src="E:\Project\doc\English/media/image82.jpeg"
-> style="width:0.15625in;height:0.15625in" alt="Check" />: When checked
-> <img src="E:\Project\doc\English/media/image82.jpeg"
-> style="width:0.15625in;height:0.15625in" alt="Check" />, regionally
-> extreme elevation points (low and high) will be oversampled, at a rate
-> of 1 point per 1600 cells.
+> <img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+> alt="Check" />: When checked
+> <img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+> alt="Check" />, regionally extreme elevation points (low and high)
+> will be oversampled, at a rate of 1 point per 1600 cells.
 >
 > Exposure is a combination of slope and aspect as it relates to
 > sunlight exposure, which in turn affects daily temperature regimes
 > (overheating of the daily maximum). If exposure values are not to be
 > included in the location list, the “No exposure” radio button
-> <img src="E:\Project\doc\English/media/image96.jpeg"
-> style="width:0.15625in;height:0.15625in" alt="RadioButton_button" />
-> must be selected. However, if exposure values are to be included, two
-> methods are available to generate exposure:
+> <img src="./media/image96.jpeg" style="width:0.15625in;height:0.15625in"
+> alt="RadioButton_button" /> must be selected. However, if exposure
+> values are to be included, two methods are available to generate
+> exposure:
 >
 > **Use DEM exposure** radio button
-> <img src="E:\Project\doc\English/media/image96.jpeg"
-> style="width:0.15625in;height:0.15625in" alt="RadioButton_button" />:
-> When selected, exposure values are computed from the elevations of the
-> points in the vicinity of the location on the DEM. It is not
-> recommended that location lists contain exposures at scales coarser
-> than 1/100 000.
+> <img src="./media/image96.jpeg" style="width:0.15625in;height:0.15625in"
+> alt="RadioButton_button" />: When selected, exposure values are
+> computed from the elevations of the points in the vicinity of the
+> location on the DEM. It is not recommended that location lists contain
+> exposures at scales coarser than 1/100 000.
 >
 > **Generate exposure** radio button
-> <img src="E:\Project\doc\English/media/image96.jpeg"
-> style="width:0.15625in;height:0.15625in" alt="RadioButton_button" />:
-> When selected, exposure values are generated at random. There are two
-> distributions to choose from: uniform distribution (Uniform radio
-> button <img src="E:\Project\doc\English/media/image96.jpeg"
-> style="width:0.15625in;height:0.15625in" alt="RadioButton_button" />),
-> or normal distribution (Normal radio button
-> <img src="E:\Project\doc\English/media/image96.jpeg"
-> style="width:0.15625in;height:0.15625in" alt="RadioButton_button" />).
+> <img src="./media/image96.jpeg" style="width:0.15625in;height:0.15625in"
+> alt="RadioButton_button" />: When selected, exposure values are
+> generated at random. There are two distributions to choose from:
+> uniform distribution (Uniform radio button
+> <img src="./media/image96.jpeg" style="width:0.15625in;height:0.15625in"
+> alt="RadioButton_button" />), or normal distribution (Normal radio
+> button
+> <img src="./media/image96.jpeg" style="width:0.15625in;height:0.15625in"
+> alt="RadioButton_button" />).
 
 ### Generate from a weather database: 
 
@@ -2365,8 +2300,8 @@ preliminary simulation may be useful to obtain an estimate of
 > corresponding database from the **Weather DB** field’s drop-down list
 > and, if needed, the filter to apply to the list of stations (using the
 > **Filter** fields browse button
-> <img src="E:\Project\doc\English/media/image87.jpeg"
-> style="width:0.27153in;height:0.13889in" alt="Browse_button" />).
+> <img src="./media/image87.jpeg" style="width:0.27153in;height:0.13889in"
+> alt="Browse_button" />).
 >
 > When using Daily/Hourly stations, the data year (e.g. 2000) for which
 > the user needs weather stations must also be specified in the **Year**
@@ -2377,16 +2312,15 @@ preliminary simulation may be useful to obtain an estimate of
 > distributed and complete and distributed.
 >
 > **Sub-region boundaries** checkbox
-> <img src="E:\Project\doc\English/media/image82.jpeg"
-> style="width:0.15in;height:0.15in" alt="Check" />: When checked
-> <img src="E:\Project\doc\English/media/image82.jpeg"
-> style="width:0.15in;height:0.15in" alt="Check" />, the user can enter
-> the corner coordinates (latitude/longitude) of a rectangular sub
-> region.
+> <img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+> alt="Check" />: When checked
+> <img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+> alt="Check" />, the user can enter the corner coordinates
+> (latitude/longitude) of a rectangular sub region.
 
 ### Creating a location list outside of BioSIM
 
-> <img src="E:\Project\doc\English/media/image97.JPG"
+> <img src="./media/image97.JPG"
 > style="width:3.64236in;height:1.60486in" />Location lists can be
 > generated outside of BioSIM and saved as comma-delimited CSV files for
 > BioSIM, using spreadsheet software such as Excel. Once such a list has
@@ -2399,7 +2333,7 @@ preliminary simulation may be useful to obtain an estimate of
 - If the file does not contain elevation data, a column called
   “Elevation” must be added and filled with BioSIM’s missing value code
   (-999). Elevations can be extracted subsequently from a DEM using the
-  Extract tool <img src="E:\Project\doc\English/media/image83.png"
+  Extract tool <img src="./media/image83.png"
   style="width:0.19584in;height:0.17803in" /> in the location list
   editor. However, following extraction, the file must be checked to
   verify that all the elevations were extracted correctly because BioSIM
@@ -2411,7 +2345,7 @@ preliminary simulation may be useful to obtain an estimate of
 - The file must contain the five compulsory columns (KeyID, Name,
   Latitude, Longitude, Elevation) spelled exactly as shown here.
 
-> <img src="E:\Project\doc\English/media/image98.JPG"
+> <img src="./media/image98.JPG"
 > style="width:2.89583in;height:1.68182in" />
 >
 > When the file is ready to be saved, the user must select \[File\]
@@ -2420,7 +2354,7 @@ preliminary simulation may be useful to obtain an estimate of
 > saved it in the \Loc subdirectory of the project. The user must click
 > on Yes if an Excel dialog opens and asks:
 >
-> <img src="E:\Project\doc\English/media/image99.JPG"
+> <img src="./media/image99.JPG"
 > style="width:3.64931in;height:0.90833in" />When attempting to close
 > Excel after having saved the file in a CSV format, Excel will enquire
 > whether the file should be saved. The user must answer Yes, because it
@@ -2436,7 +2370,7 @@ preliminary simulation may be useful to obtain an estimate of
 
 ### Extract Tools
 
-> <img src="E:\Project\doc\English/media/image100.png"
+> <img src="./media/image100.png"
 > style="width:4.49861in;height:3.19375in" />Extract tools let the
 > possibility to extract elevation, slope aspect and distance to
 > littoral.
@@ -2454,30 +2388,27 @@ preliminary simulation may be useful to obtain an estimate of
 
 ### Weather Generator Input File Manager
 
-> <img src="E:\Project\doc\English/media/image101.png"
+> <img src="./media/image101.png"
 > style="width:2.54028in;height:1.97361in" />
 
 The Weather Generator Input File Manager can be used to add, delete and
 edit Weather input files.
 
-<img src="E:\Project\doc\English/media/image62.jpeg"
-style="width:0.16736in;height:0.15625in" alt="New_" /> New: Create a new
-Weather input file which starts off with default parameter values that
-the user can then edit in the Weather Generator (WG) Parameters dialog.
+<img src="./media/image62.jpeg" style="width:0.16736in;height:0.15625in"
+alt="New_" /> New: Create a new Weather input file which starts off with
+default parameter values that the user can then edit in the Weather
+Generator (WG) Parameters dialog.
 
-<img src="E:\Project\doc\English/media/image69.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Delete_icon" /> Delete:
-Delete a selected Weather input file.
+<img src="./media/image69.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Delete_icon" /> Delete: Delete a selected Weather input file.
 
-<img src="E:\Project\doc\English/media/image63.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Edit" /> Edit: Send a
-selected Weather input file to a text editor.
+<img src="./media/image63.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Edit" /> Edit: Send a selected Weather input file to a text editor.
 
-<img src="E:\Project\doc\English/media/image70.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Copy_icon" /> Copy: Copy a
-selected Weather input file.
+<img src="./media/image70.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Copy_icon" /> Copy: Copy a selected Weather input file.
 
-<img src="E:\Project\doc\English/media/image102.jpeg"
+<img src="./media/image102.jpeg"
 style="width:0.16736in;height:0.15625in" alt="Set_as_default_icon" />
 Set as Default: Replace the weather generator’s current default
 parameter values by the values currently used in the Weather Generator
@@ -2486,7 +2417,7 @@ parameters used for all weather generations).
 
 ### Weather Generator (WG) Parameters dialog
 
-<img src="E:\Project\doc\English/media/image103.png"
+<img src="./media/image103.png"
 style="width:3.69444in;height:3.57708in" />**Data type sources:** to
 select type of data source (disaggregated data from Normals or from
 observations)
@@ -2498,10 +2429,11 @@ variables click “...”. When the weather generation is for the purpose of
 execute a specific model, at least, the mandatory weather variables for
 this model must be generated. To do this click on select climatic
 variables from model. It’s also possible to manually add variables by
-clicking on <img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.14583in;height:0.14583in" alt="Cocher" />.
+clicking on
+<img src="./media/image82.jpeg" style="width:0.14583in;height:0.14583in"
+alt="Cocher" />.
 
-<img src="E:\Project\doc\English/media/image104.png"
+<img src="./media/image104.png"
 style="width:5.23103in;height:1.71797in" />**Download a Weather
 database**: Let the possibility to download and unzip on the fly a new
 weather database from FTP to local directory. If the database already
@@ -2525,11 +2457,10 @@ database to be used in the weather generation.
 **Hourly Database name** field (drop-down list): Select the Hourly
 database to be used in the weather generation.
 
-<img src="E:\Project\doc\English/media/image56.jpeg"
-style="width:0.17917in;height:0.15625in" alt="Link_A_Database" /> **Link
-a New File**: Add paths for databases (Normals, Daily, Hourly and Gribs)
-to the linked-path list thereby making them available in the drop-down
-list.
+<img src="./media/image56.jpeg" style="width:0.17917in;height:0.15625in"
+alt="Link_A_Database" /> **Link a New File**: Add paths for databases
+(Normals, Daily, Hourly and Gribs) to the linked-path list thereby
+making them available in the drop-down list.
 
 **Nb.** **nearest** field: Number of nearest stations to match with each
 simulation location.
@@ -2547,11 +2478,10 @@ Observation type is selected. The user must enter the first and last
 year(s) for which to run the weather generation (inclusively).
 
 Use forecast checkbox (activated only in Daily mode)
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />: When checked,
-the weather generator uses forecasts available in the Daily data
-(instead of Normals). Data are considered “forecasts” when their date is
-beyond the current date.
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />: When checked, the weather generator uses forecasts
+available in the Daily data (instead of Normals). Data are considered
+“forecasts” when their date is beyond the current date.
 
 **Exposure factor (Albedo)** field (drop-down list)**:** The user can
 select “None” or “Conifer canopy” to calculate the overheating of daily
@@ -2581,13 +2511,12 @@ Four other options are available:
 # Model Execution
 
 Select a weather generation to which you want to add an Model Execution
-and click the Add Model Execution
-button <img src="E:\Project\doc\English/media/image105.jpg"
+and click the Add Model Execution button <img src="./media/image105.jpg"
 style="width:0.15139in;height:0.15139in" /> in the first row of the
 Project window’s toolbar, or select \[Project\] and then \[Add Model
 Execution …\] from the menu bar.
 
-<img src="E:\Project\doc\English/media/image106.JPG"
+<img src="./media/image106.JPG"
 style="width:3.06319in;height:2.87222in" />
 
 Buttons and fields in this dialog are as follows:
@@ -2602,11 +2531,11 @@ additional details on the Model Execution.
 **Model to Execute** field (drop-down list): A list containing all the
 models available to BioSIM. The user must select one of these models.
 
-The <img src="E:\Project\doc\English/media/image107.png"
+The <img src="./media/image107.png"
 style="width:0.17911in;height:0.20709in" /> button opens the text editor
 and displays information about the currently selected model.
 
-The <img src="E:\Project\doc\English/media/image108.png"
+The <img src="./media/image108.png"
 style="width:0.1568in;height:0.16987in" /> button open help file of the
 model when available.
 
@@ -2618,11 +2547,10 @@ subdirectory.
 
 To specify a new set of parameter values for the model selected, or to
 edit an existing set, the user must click on the
-<img src="E:\Project\doc\English/media/image109.PNG"
-style="width:0.13846in;height:0.15in" /> button to the far right of the
-field to open the Model Input File Manager dialog and the model's
-specific interface dialog. The identity and meaning of model parameters
-are model-specific.
+<img src="./media/image109.PNG" style="width:0.13846in;height:0.15in" /> button
+to the far right of the field to open the Model Input File Manager
+dialog and the model's specific interface dialog. The identity and
+meaning of model parameters are model-specific.
 
 Once a new input file has been created, it automatically becomes
 available in the **Model input** field’s drop-down list and is
@@ -2634,7 +2562,7 @@ subsequently available when the same model family is selected in the
 is used to specify values of variations of parameters file input
 parameters.
 
-The <img src="E:\Project\doc\English/media/image110.PNG"
+The <img src="./media/image110.PNG"
 style="width:0.1478in;height:0.15625in" /> button opens the Parameters
 Variations dialog. Occasionally, when conducting model behaviour
 analyses, the user can vary one or several model parameters in a model
@@ -2650,7 +2578,7 @@ where model parameter values are specified.
 
 ### Model Input File Manager 
 
-<img src="E:\Project\doc\English/media/image111.JPG"
+<img src="./media/image111.JPG"
 style="width:2.43853in;height:2.10417in" />
 
 The Model Input File Manager can be used to add, delete and edit Model
@@ -2658,24 +2586,23 @@ input files.
 
 Buttons and fields in this dialog are as follows:
 
-<img src="E:\Project\doc\English/media/image62.jpeg"
-style="width:0.16736in;height:0.15625in" alt="New_" /> New: Create a new
-Model input file in which the user can change the default parameter
-values of the model in the Model interface dialog.
+<img src="./media/image62.jpeg" style="width:0.16736in;height:0.15625in"
+alt="New_" /> New: Create a new Model input file in which the user can
+change the default parameter values of the model in the Model interface
+dialog.
 
-<img src="E:\Project\doc\English/media/image69.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Delete_icon" /> Delete:
-Delete a selected Model input file.
+<img src="./media/image69.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Delete_icon" /> Delete: Delete a selected Model input file.
 
-<img src="E:\Project\doc\English/media/image63.jpeg"
-style="width:0.16736in;height:0.15625in" alt="Edit" /> Edit: Send a
-selected Model input file to the text editor (for advanced users).
+<img src="./media/image63.jpeg" style="width:0.16736in;height:0.15625in"
+alt="Edit" /> Edit: Send a selected Model input file to the text editor
+(for advanced users).
 
-<img src="E:\Project\doc\English/media/image112.jpeg"
+<img src="./media/image112.jpeg"
 style="width:0.16736in;height:0.15625in" alt="Modèles_copy" /> Copy:
 Copy a selected Model input file.
 
-<img src="E:\Project\doc\English/media/image102.jpeg"
+<img src="./media/image102.jpeg"
 style="width:0.16736in;height:0.15625in" alt="Set_as_default_icon" />
 Set as default: Replace the model's current default parameter values by
 the values currently specified in the Model interface dialog fields
@@ -2684,7 +2611,7 @@ selected).
 
 ### Model specific interface dialog
 
-<img src="E:\Project\doc\English/media/image113.JPG"
+<img src="./media/image113.JPG"
 style="width:2.25069in;height:1.79236in" />
 
 Each model in BioSIM has its own specific interface dialog. The image to
@@ -2692,23 +2619,24 @@ the left is an example of a Model interface (in this case Degree Day
 (Annual)). Each field in this dialog contains a parameter that can be
 modified by the user. Fields can be text, integers, real numbers,
 Booleans (Yes/No), drop-down lists, or file names (associated with a
-browse button <img src="E:\Project\doc\English/media/image87.jpeg"
-style="width:0.28889in;height:0.15in" alt="Browse" />). Files that are
-local to the project can be specified in a file name field with the
-\[Project\] keyword. For example, \[Project\]\Input\Deposit.dat points
-to file Deposit.dat in the project's \Input\\ subdirectory.
+browse button
+<img src="./media/image87.jpeg" style="width:0.28889in;height:0.15in"
+alt="Browse" />). Files that are local to the project can be specified
+in a file name field with the \[Project\] keyword. For example,
+\[Project\]\Input\Deposit.dat points to file Deposit.dat in the
+project's \Input\\ subdirectory.
 
 To specify non-default parameter values, the user must click on the New
-button <img src="E:\Project\doc\English/media/image62.jpeg"
-style="width:0.16736in;height:0.15625in" alt="New_" /> in the Model
-Input File Manager dialog, type in a Model input file name, and change
-the desired parameter value(s) in the Model interface dialog. Clicking
-<img src="E:\Project\doc\English/media/image88.jpeg"
-style="width:0.50278in;height:0.15625in" alt="OK" /> in the Model Input
-File Manager dialog saves the new parameter value(s) in the specified
-*Model input* file.
+button
+<img src="./media/image62.jpeg" style="width:0.16736in;height:0.15625in"
+alt="New_" /> in the Model Input File Manager dialog, type in a Model
+input file name, and change the desired parameter value(s) in the Model
+interface dialog. Clicking
+<img src="./media/image88.jpeg" style="width:0.50278in;height:0.15625in"
+alt="OK" /> in the Model Input File Manager dialog saves the new
+parameter value(s) in the specified *Model input* file.
 
-<img src="E:\Project\doc\English/media/image114.png"
+<img src="./media/image114.png"
 style="width:2.18333in;height:2.26111in" />
 
 ## Parameter Variation dialog
@@ -2720,12 +2648,12 @@ sensitivity analysis. When a parameter is varied, the entire series of
 model execution (locations and replicates) is repeated for each new
 combination of parameter values.
 
-<img src="E:\Project\doc\English/media/image115.png"
+<img src="./media/image115.png"
 style="width:3.11042in;height:2.08681in" />**Parameters to be varied**
 in the right hand side list field are chosen from the model-specific
 parameter list appearing in the left hand side list field (**Constant
 parameters**) of the Parameter Variation dialog (accessed via the
-<img src="E:\Project\doc\English/media/image110.PNG"
+<img src="./media/image110.PNG"
 style="width:0.1478in;height:0.15625in" /> button of the Model Execution
 Editor dialog). Each parameter selected and will be varied between a
 minimum and a maximum value which the user must specify in the **Minimum
@@ -2744,8 +2672,7 @@ A new analysis of the currently-selected component (highlighted in the
 Project window) is defined with the [Analysis Editor
 dialog](#_Defining_an_Analysis). This dialog can be accessed by
 selecting \[Project\] \[Add Analysis…\] from the menu bar, clicking on
-the Add analysis button
-<img src="E:\Project\doc\English/media/image17.png"
+the Add analysis button <img src="./media/image17.png"
 style="width:0.14009in;height:0.15625in" /> on the first row of the
 Project window’s toolbar, or by right-clicking on the component in the
 Project window and selecting \[Add Analysis…\] from the Pop-up menu.
@@ -2765,7 +2692,7 @@ component’s results.
 
 ## General tab 
 
-<img src="E:\Project\doc\English/media/image116.JPG"
+<img src="./media/image116.JPG"
 style="width:2.86736in;height:2.37708in" />The *General* tab is used to
 name and describe the analysis; it also provides information on the
 various functions performed by the other tabs of the Analysis Editor
@@ -2780,7 +2707,7 @@ log window).
 
 **Internal name** field (greyed): An ID assigned internally by BioSIM.
 
-## <img src="E:\Project\doc\English/media/image117.JPG"
+## <img src="./media/image117.JPG"
 style="width:2.99167in;height:2.02361in" />Where tab
 
 The *Where* tab allows the user to spatially subset data from the parent
@@ -2789,28 +2716,27 @@ locations is to be examined.
 
 By default BioSIM processes all locations. To select a subset of
 locations, the user must check
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" /> the “Select a subset
-of locations” checkbox. This opens the location list used in the parent
-component in the *Where* tab’s list field and allow the user to select
-(<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" />) one or more locations
-that are of particular interest. <span id="_Defining_an_Analysis"
-class="anchor"></span>
+<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" /> the “Select a subset of locations” checkbox. This opens
+the location list used in the parent component in the *Where* tab’s list
+field and allow the user to select
+(<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" />) one or more locations that are of particular interest.
+<span id="_Defining_an_Analysis" class="anchor"></span>
 
 ## When tab
 
-<img src="E:\Project\doc\English/media/image118.jpeg"
+<img src="./media/image118.jpeg"
 style="width:2.60625in;height:2.16458in"
 alt="12_Analysis_Editor_dialog_When_Tab_Ex1" />The *When* tab allows the
 user to select a period within the parent component’s period to restrict
 the period covered by the analysis.
 
 To define the period of interest, the user must check
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" /> the “Select a period”
-checkbox and then use the **Beginning** and **End** fields to type in
-the first and last dates of the period to subset.
+<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" /> the “Select a period” checkbox and then use the
+**Beginning** and **End** fields to type in the first and last dates of
+the period to subset.
 
 Depending on the parent component’s temporal mode and type, the format
 of dates (beginning and end) may vary. By default, if a subset is not
@@ -2819,28 +2745,27 @@ component. If beginning and end dates are entered, they must both be in
 the same format (e.g. year/month/day).
 
 The Use current date shifted by checkboxes
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" /> can be used to specify
-beginning and/or end dates relative to the current (system clock) date.
-This is a special feature that is useful when BioSIM is executed to
-forecast events in real-time on an automatic basis. The units of the
-shift are defined by the temporal type (e.g. annual, monthly, daily,
-hourly). In a daily type of weather generation, the number entered in
-the edit boxes shifts the current day by that number of days, monthly by
-that number of months, etc.
+<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" /> can be used to specify beginning and/or end dates
+relative to the current (system clock) date. This is a special feature
+that is useful when BioSIM is executed to forecast events in real-time
+on an automatic basis. The units of the shift are defined by the
+temporal type (e.g. annual, monthly, daily, hourly). In a daily type of
+weather generation, the number entered in the edit boxes shifts the
+current day by that number of days, monthly by that number of months,
+etc.
 
 When defining a subset of the time period, the final step is to select
 the time coverage. The user has two choices:
 
-Continuous button <img src="E:\Project\doc\English/media/image119.png"
+Continuous button <img src="./media/image119.png"
 style="width:0.57778in;height:0.15625in" />: By default, the *When* tab
 is set for coverage of a “Continuous” time period using boundaries
 defined by the beginning and end dates. As a result, data from the
 entire period covered between the beginning and end dates are used by
 BioSIM.
 
-Year by Year button
-<img src="E:\Project\doc\English/media/image120.jpeg"
+Year by Year button <img src="./media/image120.jpeg"
 style="width:0.60694in;height:0.15625in" alt="Year_by_Year_button" />:
 If the “Year by Year” time coverage is selected, BioSIM uses data from
 the period covered between the beginning and end dates on a year by year
@@ -2851,36 +2776,32 @@ NOTE: If the beginning date (month and day, excluding the year) falls
 after the ending date, BioSIM starts at the end date in one year and
 stop at the beginning date in the following year.
 
-## <img src="E:\Project\doc\English/media/image121.JPG"
+## <img src="./media/image121.JPG"
 style="width:2.37153in;height:2.16806in" />What tab
 
 The *What* tab allows the user to select a subset of parameters.
 
 To select a subset of variables, the user must check
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" /> the “Select variables”
-checkbox and then select
-(<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" />) the parameters of
-interest.
+<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" /> the “Select variables” checkbox and then select
+(<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" />) the parameters of interest.
 
-## <img src="E:\Project\doc\English/media/image122.JPG"
+## <img src="./media/image122.JPG"
 style="width:2.43472in;height:2.28542in" />Which tab
 
 The *Which* tab allows the user to select a subset of variables. For
 example, to limit the number of maps created in a mapping component.
 
 To select a subset of variables, the user must check
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" /> the “Select variables”
-checkbox and then select
-(<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" />) the variables of
-interest.
+<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" /> the “Select variables” checkbox and then select
+(<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" />) the variables of interest.
 
 ## How tab
 
-<img src="E:\Project\doc\English/media/image123.JPG"
+<img src="./media/image123.JPG"
 style="width:2.71389in;height:2.35694in" />
 
 The *How* tab is the most complex tab in the Analysis Editor dialog and
@@ -2899,14 +2820,14 @@ results of the statistical parent component.
 
 The second part of the tab is activated when the Define time
 transformation checkbox is checked
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" /> and is used for time
-transformation. It allows the user to transform results from one time
-format (e.g. daily) to another time format (e.g. annual). Each time
-format is composed of a type (Hourly, daily, monthly or annual) and a
-mode (for each year or over all years). If the “For each year” mode is
-selected BioSIM separates values by year before working with them. If
-the “Over all years” mode is selected, BioSIM uses the entire period.
+<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" /> and is used for time transformation. It allows the user
+to transform results from one time format (e.g. daily) to another time
+format (e.g. annual). Each time format is composed of a type (Hourly,
+daily, monthly or annual) and a mode (for each year or over all years).
+If the “For each year” mode is selected BioSIM separates values by year
+before working with them. If the “Over all years” mode is selected,
+BioSIM uses the entire period.
 
 The following example is meant to illustrate the difference between the
 “For each year” and “Over all years” options: if a model execution
@@ -2922,15 +2843,14 @@ Two types of time transformation can be performed in BioSIM: statistics
 or events.
 
 When the **Statistics** radio button
-<img src="E:\Project\doc\English/media/image96.jpeg"
-style="width:0.15625in;height:0.15625in" alt="RadioButton_button" /> is
-selected, the user can compute statistics (lowest value, mean, standard
-deviation, highest value, etc.). The user can choose to compute all
-statistics or one statistic at a time. If all statistics are computed,
-it is not recommended to define a final computation (see the definition
-below) because the sequence of computations is not always clear and
-unexpected results can be obtained. The 10 options available in the
-drop-down list are:
+<img src="./media/image96.jpeg" style="width:0.15625in;height:0.15625in"
+alt="RadioButton_button" /> is selected, the user can compute statistics
+(lowest value, mean, standard deviation, highest value, etc.). The user
+can choose to compute all statistics or one statistic at a time. If all
+statistics are computed, it is not recommended to define a final
+computation (see the definition below) because the sequence of
+computations is not always clear and unexpected results can be obtained.
+The 10 options available in the drop-down list are:
 
 - All statistics (by default)
 
@@ -2963,12 +2883,11 @@ drop-down list are:
 - Nb Values
 
 When the **Event** radio
-button<img src="E:\Project\doc\English/media/image96.jpeg"
-style="width:0.15625in;height:0.15625in" alt="RadioButton_button" /> is
-selected, the user can extract an event. An event is a time at which
-something occurs (e.g. time when variable is maximum). In the “event”
-definitions below, a criterion is often needed in the event’s
-definition. The choices available are:
+button<img src="./media/image96.jpeg" style="width:0.15625in;height:0.15625in"
+alt="RadioButton_button" /> is selected, the user can extract an event.
+An event is a time at which something occurs (e.g. time when variable is
+maximum). In the “event” definitions below, a criterion is often needed
+in the event’s definition. The choices available are:
 
 - Time when variables are maximum (default)
 
@@ -2991,7 +2910,7 @@ definition. The choices available are:
 - Time when variables stabilizes (tolerance …)
 
 When an event criterion is needed, the edit box
-<img src="E:\Project\doc\English/media/image124.jpeg"
+<img src="./media/image124.jpeg"
 style="width:0.24306in;height:0.15625in" alt="Modèles_Box_empty" /> to
 the right of the drop-down list is enabled allowing the user to enter a
 value. For example, to determine the first time when variables are
@@ -3007,20 +2926,19 @@ averages over replications, parameters or locations (or any combination
 thereof):
 
 When the Over replications checkbox is checked
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Check" /> (checked by
-default), BioSIM computes the mean over all replications.
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Check" /> (checked by default), BioSIM computes the mean over all
+replications.
 
 When the Over parameters checkbox is checked
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Check" />, BioSIM computes
-the mean over all parameter values (used when model parameters have been
-varied)
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Check" />, BioSIM computes the mean over all parameter values (used
+when model parameters have been varied)
 
 When the Over locations checkbox is checked
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Check" />, BioSIM computes
-the mean value over all locations selected in the *Where* tab.
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Check" />, BioSIM computes the mean value over all locations
+selected in the *Where* tab.
 
 Additional notes: The output of an analysis always depends on what is
 selected in the drop-down lists of the output time format of the *How*
@@ -3073,12 +2991,12 @@ mapping component be added directly to a model execution.
 
 ##  Mapping dialog
 
-<img src="E:\Project\doc\English/media/image125.JPG"
+<img src="./media/image125.JPG"
 style="width:3.51667in;height:2.52917in" />
 
 To open the Mapping dialog and add a mapping component to a project, the
 user can either click the Add Mapping button
-<img src="E:\Project\doc\English/media/image20.png"
+<img src="./media/image20.png"
 style="width:0.15137in;height:0.15625in" />, select \[Project\] \[Add
 Mapping…\] from the menu bar, or right-click on the component in the
 Project window and select \[Add Mapping…\] from the Pop-up menu.
@@ -3092,10 +3010,11 @@ dimensions, replication, variables and parameters.
 The two ingredients required for mapping with BioSIM are (1) an input
 DEM that has been adequately [linked to
 BioSIM](#running-components-creating-the-output-database) (using the
-browse button <img src="E:\Project\doc\English/media/image87.jpeg"
-style="width:0.27153in;height:0.13889in" alt="Browse_button" /> to the
-right of the **Input DEM** field), and (2) a component (usually an
-analysis) using locations in the area covered by the input DEM.
+browse button
+<img src="./media/image87.jpeg" style="width:0.27153in;height:0.13889in"
+alt="Browse_button" /> to the right of the **Input DEM** field), and (2)
+a component (usually an analysis) using locations in the area covered by
+the input DEM.
 
 Mapping components can be added to a component whose output results are
 (1) statistical or (2) temporal (dates) (e.g. to create a map of the
@@ -3123,16 +3042,15 @@ the landscape level: Spatial Regression, Universal Kriging, Inverse
 Weighted Distance and Thin Plate Splines. Once a method is selected,
 additional options may be specified through the Advanced Mapping Options
 dialog accessed via the browse button
-<img src="E:\Project\doc\English/media/image87.jpeg"
-style="width:0.27153in;height:0.13889in" alt="Browse_button" /> on the
-right hand side of this field (see below for more detail).
+<img src="./media/image87.jpeg" style="width:0.27153in;height:0.13889in"
+alt="Browse_button" /> on the right hand side of this field (see below
+for more detail).
 
 **Input DEM** field (drop-down list): Allows the user to select the DEM
 for the mapping component. DEM’s can be added using the browse button
-<img src="E:\Project\doc\English/media/image87.jpeg"
-style="width:0.27153in;height:0.13889in" alt="Browse_button" /> on the
-right hand side of this field (see the *Input Maps* page of the Linked
-Data Manager dialog for more details).
+<img src="./media/image87.jpeg" style="width:0.27153in;height:0.13889in"
+alt="Browse_button" /> on the right hand side of this field (see the
+*Input Maps* page of the Linked Data Manager dialog for more details).
 
 **Output map** **name** field: Allows the user to enter an output map
 name. Because a mapping component can create more than one map, a
@@ -3165,7 +3083,7 @@ event data before and after interpolation.
 
 ### Transformation dialog
 
-<img src="E:\Project\doc\English/media/image126.JPG"
+<img src="./media/image126.JPG"
 style="width:2.14514in;height:2.87986in" />
 
 In some cases, a transformation of the output should be used prior to
@@ -3176,9 +3094,8 @@ so that values on the output map remain between 0 and 1.
 
 To transform event data, the user can access the Transformation dialog
 by clicking the browse button
-<img src="E:\Project\doc\English/media/image87.jpeg"
-style="width:0.27153in;height:0.13889in" alt="Browse_button" /> to the
-right of this field.
+<img src="./media/image87.jpeg" style="width:0.27153in;height:0.13889in"
+alt="Browse_button" /> to the right of this field.
 
 **Créer un fichier de style** : permet la création automatique d’un
 fichier de style (.qml) pour QGIS. Ce fichier est enregistrer avec la
@@ -3186,30 +3103,30 @@ carte de sortie dans le sous répertoire « MapOutput ».
 
 **Output directory** field: Shows the directory in which the output map
 will be stored. The browse button
-<img src="E:\Project\doc\English/media/image87.jpeg"
-style="width:0.27153in;height:0.13889in" alt="Browse_button" /> to the
-right of this field can be used to access the project’s MapOutput
-directory (to see what output maps it already contains, for example).
+<img src="./media/image87.jpeg" style="width:0.27153in;height:0.13889in"
+alt="Browse_button" /> to the right of this field can be used to access
+the project’s MapOutput directory (to see what output maps it already
+contains, for example).
 
 Cross-validation only checkbox
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />: When this is
-checked <img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />, only the
-computation of the best mapping parameters and the cross-validation R²
-(goodness-of-fit) of the interpolation are computed. The map itself is
-not created.
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />: When this is checked
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />, only the computation of the best mapping parameters and
+the cross-validation R² (goodness-of-fit) of the interpolation are
+computed. The map itself is not created.
 
 ### Advanced Mapping Options dialog
 
-<img src="E:\Project\doc\English/media/image127.png"
+<img src="./media/image127.png"
 style="width:3.08946in;height:3.49268in" />
 
 Fields in the Advanced Mapping Options dialog (accessed by clicking the
-browse button <img src="E:\Project\doc\English/media/image87.jpeg"
-style="width:0.27153in;height:0.13889in" alt="Browse_button" /> to the
-far right of the **Interpolation method** field) are activated in
-accordance with the interpolation method selected in the Mapping dialog.
+browse button
+<img src="./media/image87.jpeg" style="width:0.27153in;height:0.13889in"
+alt="Browse_button" /> to the far right of the **Interpolation method**
+field) are activated in accordance with the interpolation method
+selected in the Mapping dialog.
 
 **Number of points** field: Number of nearest neighbours selected to
 perform the interpolation
@@ -3236,29 +3153,27 @@ values. 3 types are available:
 - Calibration/Validation: both
 
 **Apply global range limits (standard deviation)**
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" /> checkbox: When
-this is checked <img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />, range limits
-are applied over the entire map (global) based on the minimum (Min),
-maximum (Max) and a multiplier (specified in the corresponding field) of
-the standard deviation of all point values. If the **Limit to range**
-checkbox is checked <img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />, map values
-outside of the range are set to the global range limits. Otherwise, they
-are set to “no data”.
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" /> checkbox: When this is checked
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />, range limits are applied over the entire map (global)
+based on the minimum (Min), maximum (Max) and a multiplier (specified in
+the corresponding field) of the standard deviation of all point values.
+If the **Limit to range** checkbox is checked
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />, map values outside of the range are set to the global
+range limits. Otherwise, they are set to “no data”.
 
 **Apply global range limits (fixed)**
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" /> checkbox: When
-this is checked <img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />, range limits
-are applied over the entire map (global) based on the minimum (Min),
-maximum (Max) values specified. If the **Limit to range** checkbox is
-checked <img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />, map values
-outside of the range are set to the range limits. Otherwise, they are
-set to “no data”.
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" /> checkbox: When this is checked
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />, range limits are applied over the entire map (global)
+based on the minimum (Min), maximum (Max) values specified. If the
+**Limit to range** checkbox is checked
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />, map values outside of the range are set to the range
+limits. Otherwise, they are set to “no data”.
 
 Specifying other fields is a specialist’s task that is not recommended
 to the average user, and requires specific knowledge of the
@@ -3309,18 +3224,17 @@ combination may be elevation and exposure (slope/aspect) on sufficiently
 small map extents when exposure is part of the location list.
 
 **Apply local range limits (standard deviation)**
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" /> checkbox: When
-this is checked <img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />, range limits
-are applied to the map cell being estimated (local), based on the
-minimum (Min), maximum (Max) and a multiplier (specified in the
-corresponding field) of the standard deviation of the neighborhood point
-values. If the **Limit to range** checkbox is checked
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />, map values
-outside of the range are set to the local range limits. Otherwise, they
-are set to “no data”.
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" /> checkbox: When this is checked
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />, range limits are applied to the map cell being
+estimated (local), based on the minimum (Min), maximum (Max) and a
+multiplier (specified in the corresponding field) of the standard
+deviation of the neighborhood point values. If the **Limit to range**
+checkbox is checked
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />, map values outside of the range are set to the local
+range limits. Otherwise, they are set to “no data”.
 
 ### Interpolation method 3: Inverse Weighted Distance
 
@@ -3330,9 +3244,8 @@ calculating the average of *N* nearby values *u<sub>i</sub>* at
 locations (*x<sub>i</sub>*, *y<sub>i</sub>*), weighted by the inverse of
 their distance *d<sub>i</sub>* to the point of interpolation:
 
-![](E:\Project\doc\English/media/image128.wmf)where
-![](E:\Project\doc\English/media/image129.wmf)and
-![](E:\Project\doc\English/media/image130.wmf)
+![](./media/image128.wmf)where ![](./media/image129.wmf)and
+![](./media/image130.wmf)
 
 Here*, P* is a positive exponent, called the power parameter, specified
 in the Power field (typically, *P* = 2). The number of nearby value used
@@ -3342,9 +3255,9 @@ this dialog.
 A modified method, thought to produce superior interpolated surface,
 uses a different weight function:
 
-![](E:\Project\doc\English/media/image131.wmf) where
-![](E:\Project\doc\English/media/image132.wmf) and *h*<sub>max</sub> is
-the maximum distance *h* among the *N* neighbours used in the averaging.
+![](./media/image131.wmf) where ![](./media/image132.wmf) and
+*h*<sub>max</sub> is the maximum distance *h* among the *N* neighbours
+used in the averaging.
 
 **Method** field: Select either Classical or Modified, or let BioSIM
 choose the best.
@@ -3395,14 +3308,14 @@ Once one or several components have been defined, the next step is to
 execute them. Components (weather generation, model execution, analyses,
 etc.) must be run before their results are available to be viewed and
 analysed. For a component to be run, it must be checked
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" /> in the Project window.
+<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" /> in the Project window.
 
-Checked <img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" /> components can be run
-either by selecting \[Execute Checked\] \[Project\] from the menu bar,
-clicking the Execute Checked button
-<img src="E:\Project\doc\English/media/image11.png"
+Checked
+<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" /> components can be run either by selecting
+\[Execute Checked\] \[Project\] from the menu bar, clicking the Execute
+Checked button <img src="./media/image11.png"
 style="width:0.15253in;height:0.15625in" /> in the main window’s
 toolbar, or right-clicking on the component in the Project window and
 selecting \[Execute Checked\] from the Pop-up menu.
@@ -3413,9 +3326,9 @@ weather generation, it is important to re-execute the component (and all
 there child) to update its outputs. When a component is updated, all the
 child components must be updated as well. To run a component and all of
 its child components simultaneously the user must make sure that they
-are all checked <img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15in;height:0.15in" alt="Check" /> before re-executing
-them.
+are all checked
+<img src="./media/image82.jpeg" style="width:0.15in;height:0.15in"
+alt="Check" /> before re-executing them.
 
 Once the checked components have been executed, the Execute Message log
 window displays information on each component’s last execution. This
@@ -3433,7 +3346,7 @@ by selecting it in the Project window. The *Data* tab of BioSIM’s main
 window shows the results in tabular form, while the *Graph* tab allows
 the user to create and display them graphically.
 
-<img src="E:\Project\doc\English/media/image133.png"
+<img src="./media/image133.png"
 style="width:3.09435in;height:2.79366in" />The **drop-down list** in the
 upper right corner of the main window allows the user to choose the
 statistic to view in the *Spreadsheet* tab. The “Nb Values” selection in
@@ -3454,25 +3367,25 @@ type and mode of the component.
 
 ## Exporting results
 
-<img src="E:\Project\doc\English/media/image134.png"
+<img src="./media/image134.png"
 style="width:1.47639in;height:2.9875in" />The Export window contains the
 definition of export files (to access results outside of BioSIM).
 
 It is possible to export results to disk
-(<img src="E:\Project\doc\English/media/image135.png"
+(<img src="./media/image135.png"
 style="width:0.15137in;height:0.15625in" />) or directly to a
-spreadsheet (<img src="E:\Project\doc\English/media/image136.png"
+spreadsheet (<img src="./media/image136.png"
 style="width:0.16181in;height:0.15282in" />). The user can indicate to
 BioSIM which spreadsheet software to use by clicking on the Options
-button <img src="E:\Project\doc\English/media/image137.jpeg"
+button <img src="./media/image137.jpeg"
 style="width:0.15625in;height:0.15625in" alt="Options" />, or by
 selecting \[View\] \[Options…\] from the menu bar. This opens the
 Options dialog on the *Links* page in which to browse for
-(<img src="E:\Project\doc\English/media/image138.png"
-style="width:0.15in;height:0.145in" />) the preferred spreadsheet
-software path in the **Spreadsheet** field. If BioSIM is unable to find
-the spreadsheet software on the computer, a dialog appears allowing the
-user to browse and indicate to BioSIM where to find it.
+(<img src="./media/image138.png" style="width:0.15in;height:0.145in" />)
+the preferred spreadsheet software path in the **Spreadsheet** field. If
+BioSIM is unable to find the spreadsheet software on the computer, a
+dialog appears allowing the user to browse and indicate to BioSIM where
+to find it.
 
 The Export window contains the list of exports currently defined for the
 selected component. When a component contains pre-defined exports, the
@@ -3481,30 +3394,29 @@ export files are over-written each time the component is executed.
 Buttons and fields in the Export window are as follows:
 
 When the Automatically export at execution checkbox
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" /> is checked,
-BioSIM automatically exports the results each time the component is
-executed.
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" /> is checked, BioSIM automatically exports the results
+each time the component is executed.
 
 **File name** field**:** Name of the file where the results of the
 export are to be stored. All exports are saved as CSV files in the
 <u>\Output\\</u> subdirectory of the project.
 
-<img src="E:\Project\doc\English/media/image135.png"
+<img src="./media/image135.png"
 style="width:0.14961in;height:0.16535in" /> Export Now: Export the
 results into a CSV file in the \Output\\ subdirectory.
 
-<img src="E:\Project\doc\English/media/image136.png"
+<img src="./media/image136.png"
 style="width:0.18898in;height:0.17717in" /> To Spreadsheet: Export the
 results to disk and simultaneously send them to the user’s spreadsheet
 (e.g. Excel).
 
-<img src="E:\Project\doc\English/media/image139.png"
+<img src="./media/image139.png"
 style="width:0.11417in;height:0.12598in" /> To Spreadsheet II: Export
 the results to disk and simultaneously send them to the user’s
 spreadsheet II (e.g. LibreOffice Calc)
 
-<img src="E:\Project\doc\English/media/image138.png"
+<img src="./media/image138.png"
 style="width:0.16142in;height:0.14961in" /> Open Output Directory: Opens
 the <u>\\</u>Output<u>\\</u> subdirectory of the project. In addition to
 exports, the <u>\Output\\</u> subdirectory also contains the results of
@@ -3520,10 +3432,9 @@ selected component.
 The user can select a subset of variables (upper list field) and
 statistics (lower list field) to be exported. Variables and statistics
 to be exported can be added or removed by checking
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" /> them but they
-are exported in the same order in which they appear (the order cannot be
-changed).
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" /> them but they are exported in the same order in which
+they appear (the order cannot be changed).
 
 # Other components
 
@@ -3531,7 +3442,7 @@ changed).
 
 To open the Function Analysis dialog and add a function analysis
 component to a project, the user can either click the Add Function
-Analysis button <img src="E:\Project\doc\English/media/image21.png"
+Analysis button <img src="./media/image21.png"
 style="width:0.14205in;height:0.15625in" /> on the project window’s
 toolbar, select \[Project\] \[Add Function Analysis…\] from the menu
 bar, or right-click on the component to be analysed in the Project
@@ -3539,7 +3450,7 @@ window and select \[Add Function Analysis…\] from the Pop-up menu.
 
 ### Function Analysis dialog
 
-<img src="E:\Project\doc\English/media/image140.jpeg"
+<img src="./media/image140.jpeg"
 style="width:4.19097in;height:2.75486in" alt="Function_Analysis" />
 
 A function analysis can be used to perform logical or arithmetic
@@ -3558,26 +3469,25 @@ the parent component. They are used in the formulation of the equations
 that define the output variable(s) of the function analysis.
 
 **Equation (one equation per output variable)** field: To create a new
-variable (<img src="E:\Project\doc\English/media/image141.jpeg"
-style="width:0.16736in;height:0.15in" alt="Modèles_New" />) and define
-it. A new variable’s name is typed-in by the user in the left hand side
-of the panel witch lists all the function analysis output variables
-defined by the user. Buttons at the top of the left hand side panel can
-be used to perform the following:
+variable
+(<img src="./media/image141.jpeg" style="width:0.16736in;height:0.15in"
+alt="Modèles_New" />) and define it. A new variable’s name is typed-in
+by the user in the left hand side of the panel witch lists all the
+function analysis output variables defined by the user. Buttons at the
+top of the left hand side panel can be used to perform the following:
 
-<img src="E:\Project\doc\English/media/image141.jpeg"
-style="width:0.16736in;height:0.15in" alt="Modèles_New" /> New: Add a
-new output variable.
+<img src="./media/image141.jpeg" style="width:0.16736in;height:0.15in"
+alt="Modèles_New" /> New: Add a new output variable.
 
-<img src="E:\Project\doc\English/media/image142.jpeg"
+<img src="./media/image142.jpeg"
 style="width:0.16736in;height:0.15625in" alt="Modèles_Delete" /> Delete:
 Delete a selected output variable.
 
-<img src="E:\Project\doc\English/media/image143.jpeg"
+<img src="./media/image143.jpeg"
 style="width:0.16736in;height:0.15625in" alt="Modèles_up" /> Move Item
 up: Move a selected output variable up in the list.
 
-<img src="E:\Project\doc\English/media/image144.jpeg"
+<img src="./media/image144.jpeg"
 style="width:0.16736in;height:0.15625in" alt="Modèles_down" /> Move Item
 down: Move a selected output variable down in the list.
 
@@ -3594,9 +3504,9 @@ panel and must be edited there and not in the right hand side panel
 **Title** field: Text that appears in the result column header either in
 the *Data* tab of the main window where the results can be viewed, or in
 export files (text or spreadsheet) when the results are exported using
-the Export Now <img src="E:\Project\doc\English/media/image145.jpeg"
+the Export Now <img src="./media/image145.jpeg"
 style="width:0.16736in;height:0.15625in" alt="Exporter" /> or To
-Spreadsheet <img src="E:\Project\doc\English/media/image146.jpeg"
+Spreadsheet <img src="./media/image146.jpeg"
 style="width:0.16736in;height:0.15625in" alt="Vers_chiffrier_" /> button
 in the Export window.
 
@@ -3613,35 +3523,35 @@ equation is typed in by the user in the Value column next to the new
 variable’s Equation field on the right hand side of the panel. For a
 complete list of the operators, functions and constants available for
 equations, the user can click the
-<img src="E:\Project\doc\English/media/image147.jpeg"
-style="width:0.5375in;height:0.15625in" alt="Help" /> button.
+<img src="./media/image147.jpeg" style="width:0.5375in;height:0.15625in"
+alt="Help" /> button.
 
 **Internal name** field: An ID assigned internally by BioSIM to locate
 each component of a project.
 
-### <img src="E:\Project\doc\English/media/image148.jpeg"
+### <img src="./media/image148.jpeg"
 style="width:3.14514in;height:2.12639in" alt="Analysis_Function_Test" />Analysis Function Test dialog
 
-The <img src="E:\Project\doc\English/media/image149.jpeg"
-style="width:1in;height:0.15625in" alt="Function_Test" /> button opens
-the Analysis Function Test dialog. It allows the user to evaluate the
-syntax of each new variable’s equation using numbers that are entered in
-the left hand side list field’s Values column and clicking the
-<img src="E:\Project\doc\English/media/image150.jpeg"
-style="width:0.5375in;height:0.15625in" alt="Evaluate" /> button.
+The <img src="./media/image149.jpeg" style="width:1in;height:0.15625in"
+alt="Function_Test" /> button opens the Analysis Function Test dialog.
+It allows the user to evaluate the syntax of each new variable’s
+equation using numbers that are entered in the left hand side list
+field’s Values column and clicking the
+<img src="./media/image150.jpeg" style="width:0.5375in;height:0.15625in"
+alt="Evaluate" /> button.
 
 ## Weather Input Analysis
 
 To open the Weather Input Analysis dialog and add a weather input
 analysis component to a project, the user can either click the Add
 Weather Input Analysis button
-<img src="E:\Project\doc\English/media/image22.png"
-style="width:0.14118in;height:0.15in" /> on the project window’s
-toolbar, select \[Project\] \[Add Weather Input Analysis…\] from the
-menu bar, or right-click on a weather generation in the Project window
-and select \[Add Weather Input Analysis…\] from the Pop-up menu.
+<img src="./media/image22.png" style="width:0.14118in;height:0.15in" />
+on the project window’s toolbar, select \[Project\] \[Add Weather Input
+Analysis…\] from the menu bar, or right-click on a weather generation in
+the Project window and select \[Add Weather Input Analysis…\] from the
+Pop-up menu.
 
-<img src="E:\Project\doc\English/media/image151.jpeg"
+<img src="./media/image151.jpeg"
 style="width:3.21806in;height:1.96389in" alt="Input_Analysis" />An
 weather input analysis can only be performed on a weather generation. It
 is used to explore the weather inputs used in the weather generation.
@@ -3686,11 +3596,11 @@ each component of a project.
 
 ## Import a File as a Component
 
-<img src="E:\Project\doc\English/media/image152.JPG"
+<img src="./media/image152.JPG"
 style="width:2.95278in;height:2.61806in" />External files to be imported
 as components can only be added to a group component. To open the Import
 a File as a Component dialog, the user can either click the Add Import
-Component button <img src="E:\Project\doc\English/media/image23.png"
+Component button <img src="./media/image23.png"
 style="width:0.19481in;height:0.18831in" /> on the project window’s
 toolbar, select \[Project\] \[Add Import File…\] from the menu bar, or
 right-click on a group in the Project window and select \[Add Import
@@ -3704,12 +3614,12 @@ located in the \Input\\ subdirectory of the project.
 **Internal name** field: An ID assigned internally by BioSIM to locate
 each component of a project.
 
-## <img src="E:\Project\doc\English/media/image153.JPG"
+## <img src="./media/image153.JPG"
 style="width:2.61597in;height:2.88264in" />Merge
 
 To open the Merge dialog and add a merge component to a project, the
 user can either click the Add Merge button
-<img src="E:\Project\doc\English/media/image19.png"
+<img src="./media/image19.png"
 style="width:0.19413in;height:0.16883in" /> on the project window’s
 toolbar, select \[Project\] \[Add Merge…\] from the menu bar, or
 right-click on the appropriate group component in the Project window and
@@ -3740,7 +3650,7 @@ team.
 
 **Simulation period**: period for which you want to simulate dispersal.
 
-<img src="E:\Project\doc\English/media/image154.png"
+<img src="./media/image154.png"
 style="width:3.89792in;height:5.83194in" />**Maximum moth**: for a
 question of simulation time, let the possibility to limit the number of
 moths that flight.
@@ -3776,7 +3686,7 @@ the end of the season.
 
 ## Add curve calibration
 
-<img src="E:\Project\doc\English/media/image155.png"
+<img src="./media/image155.png"
 style="width:3.675in;height:3.79792in" />
 
 Let the possibility to fit different type of curve over biological
@@ -3856,10 +3766,9 @@ outputs results are no longer available.
 The WeatherUpdater application is used to create, edit, and update the
 weather database (hourly, daily, normals, and Gribs).
 
-<img src="E:\Project\doc\English/media/image156.JPG"
+<img src="./media/image156.JPG"
 style="width:6.62598in;height:3.8937in" />To open the WeatherUpdater,
-click the Open WeatherUpdater button
-<img src="E:\Project\doc\English/media/image157.png"
+click the Open WeatherUpdater button <img src="./media/image157.png"
 style="width:0.14565in;height:0.15311in" /> on the BioSIM window’s
 toolbar.
 
@@ -3874,15 +3783,14 @@ etc.).
 
 The DailyEditor and HourlyEditor application can be used to visualize
 and modify the Daily/Hourly database. To open the DailyEditor
-application, click the Open DailyEditor
-<img src="E:\Project\doc\English/media/image158.png"
+application, click the Open DailyEditor <img src="./media/image158.png"
 style="width:0.22361in;height:0.20764in" /> button in the BioSIM
 toolbar. To open the HourlyEditor application, click the Open
-HourlyEditor <img src="E:\Project\doc\English/media/image159.png"
+HourlyEditor <img src="./media/image159.png"
 style="width:0.14527in;height:0.14931in" /> button in the BioSIM
 toolbar.
 
-<img src="E:\Project\doc\English/media/image160.JPG"
+<img src="./media/image160.JPG"
 style="width:6.59514in;height:3.61806in" />
 
 The station list window displays all existing stations in the database.
@@ -3896,11 +3804,11 @@ summarize on the fly on a hourly, daily, monthly or annual basis.
 
 The NormalsEditor application is used to visualize and modify the
 Normals database. To open the NormalsEditor application, click the Open
-NormalsEditor <img src="E:\Project\doc\English/media/image161.png"
+NormalsEditor <img src="./media/image161.png"
 style="width:0.19136in;height:0.21099in" /> button in the BioSIM
 toolbar.
 
-<img src="E:\Project\doc\English/media/image162.JPG"
+<img src="./media/image162.JPG"
 style="width:6.59514in;height:4.00278in" />
 
 The NormalsEditor application contains the same windows as the Hourly
@@ -3918,12 +3826,12 @@ locations.
 
 To open the MatchStations application, the user must select a weather
 generation in the Project window and either click the Show Matched
-Stations button <img src="E:\Project\doc\English/media/image163.png"
+Stations button <img src="./media/image163.png"
 style="width:0.16736in;height:0.15311in" /> on the main toolbar, or
 select \[Project\] \[Show Matched Stations…\] from the menu bar, or
 right-click on it and select \[Show Matched Stations…\].
 
-<img src="E:\Project\doc\English/media/image164.JPG"
+<img src="./media/image164.JPG"
 style="width:6.67496in;height:3.12986in" />
 
 In the «Inputs» window, you can select the type of data (daily, hourty),
@@ -3996,40 +3904,37 @@ BioSIM please refer to the “Models and model interfaces” document.
 
 To access BioSIM’s Options dialog the user must select \[View\]
 \[Options\] from the menu bar, or click the Options button
-<img src="E:\Project\doc\English/media/image137.jpeg"
-style="width:0.15in;height:0.15in" alt="Options_button" /> on the main
-window’s toolbar. The Options dialog is also accessible through many of
-the other dialogs using either an Options button
-<img src="E:\Project\doc\English/media/image60.jpeg"
-style="width:0.16736in;height:0.15625in"
+<img src="./media/image137.jpeg" style="width:0.15in;height:0.15in"
+alt="Options_button" /> on the main window’s toolbar. The Options dialog
+is also accessible through many of the other dialogs using either an
+Options button
+<img src="./media/image60.jpeg" style="width:0.16736in;height:0.15625in"
 alt="Ouvrir_le_dialogue_d&#39;options" />, or a browse button
-<img src="E:\Project\doc\English/media/image87.jpeg"
-style="width:0.28889in;height:0.15in" alt="Parcourir" />. In those
-instances, BioSIM has been configured to redirect the user to the
-relevant page of the Options dialog.
+<img src="./media/image87.jpeg" style="width:0.28889in;height:0.15in"
+alt="Parcourir" />. In those instances, BioSIM has been configured to
+redirect the user to the relevant page of the Options dialog.
 
 This dialog contains six pages used to specify or modify key setup
 information.
 
 ## BioSIM Options page 
 
-<img src="E:\Project\doc\English/media/image165.jpeg"
+<img src="./media/image165.jpeg"
 style="width:2.99306in;height:2.04097in" />
 
 By default, BioSIM does not save the project upon execution. To have
 BioSIM save the project automatically just before executing a task,
 check the Save at execution checkbox
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />. By default
-BioSIM does not export rows containing only missing data. Check the
-Export all rows even if it only missing data checkbox
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" /> to export all
-rows.
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />. By default BioSIM does not export rows containing only
+missing data. Check the Export all rows even if it only missing data
+checkbox
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" /> to export all rows.
 
 ## Directories page
 
-<img src="E:\Project\doc\English/media/image166.JPG"
+<img src="./media/image166.JPG"
 style="width:3.12338in;height:2.03889in" />In this page, BioSIM’s global
 and local directories (or paths) are listed. Two can be set by the user:
 global **Weather** and **Input maps (elevations).** The others are set
@@ -4050,18 +3955,18 @@ menu \[Tools\]\[Linked Data Manager\], or when defining a mapping
 component). When such specific links are created, BioSIM automatically
 adds the linked DEM’s extension to the DEM format list.
 
-<img src="E:\Project\doc\English/media/image167.png"
+<img src="./media/image167.png"
 style="width:0.27083in;height:0.18371in" /> **New:** to add new item
 
-<img src="E:\Project\doc\English/media/image168.png"
+<img src="./media/image168.png"
 style="width:0.23377in;height:0.18264in" /> **Delete:** to delete a
 select item
 
-<img src="E:\Project\doc\English/media/image169.png"
+<img src="./media/image169.png"
 style="width:0.2013in;height:0.16042in" /> **Move up:** move select item
 up
 
-<img src="E:\Project\doc\English/media/image170.png"
+<img src="./media/image170.png"
 style="width:0.19914in;height:0.15584in" />**Move down:** move select
 item down
 
@@ -4070,7 +3975,7 @@ local project subdirectories.
 
 ## Links page 
 
-<img src="E:\Project\doc\English/media/image171.JPG"
+<img src="./media/image171.JPG"
 style="width:2.94167in;height:2.16806in" />
 
 It is also useful to set the paths of applications that BioSIM can be
@@ -4085,7 +3990,7 @@ to be set by the user using the browse button (…).
 
 ## Region page
 
-<img src="E:\Project\doc\English/media/image172.JPG"
+<img src="./media/image172.JPG"
 style="width:2.9427in;height:2.11039in" />
 
 The *Region* page allows the user to modify the variable delimiters and
@@ -4145,47 +4050,45 @@ by their description and an example:
 
 ## Advanced Options page
 
-<img src="E:\Project\doc\English/media/image173.JPG"
+<img src="./media/image173.JPG"
 style="width:2.94306in;height:1.91111in" />While these options are often
 adequately set-up by default, it is good to know what they are and how
 they are set.
 
 Run weather generation even if none of the simulation points are within
-<img src="E:\Project\doc\English/media/image174.jpeg"
-style="width:0.30069in;height:0.15in" alt="300box" /> km of the nearest
-normals or daily/hourly station checkbox
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />: When
-simulation points are farther than a given distance from the nearest
-source of weather data (300 km by default), BioSIM normally aborts the
-simulation and sends an error message to the Output Message Log window.
-The default distance can be changed, and BioSIM can be forced to run
-despite this situation.
+<img src="./media/image174.jpeg" style="width:0.30069in;height:0.15in"
+alt="300box" /> km of the nearest normals or daily/hourly station
+checkbox
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />: When simulation points are farther than a given
+distance from the nearest source of weather data (300 km by default),
+BioSIM normally aborts the simulation and sends an error message to the
+Output Message Log window. The default distance can be changed, and
+BioSIM can be forced to run despite this situation.
 
 Warn when a simulation point is farther than
-<img src="E:\Project\doc\English/media/image175.jpeg"
-style="width:0.30069in;height:0.15in" alt="500box" /> km of the nearest
-normals or daily/hourly station checkbox
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />: BioSIM always
-sends a warning to the Output Message Log window when simulation points
-are farther than a certain distance to the nearest source of weather
-data (500 km by default). This distance can be changed.
+<img src="./media/image175.jpeg" style="width:0.30069in;height:0.15in"
+alt="500box" /> km of the nearest normals or daily/hourly station
+checkbox
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />: BioSIM always sends a warning to the Output Message Log
+window when simulation points are farther than a certain distance to the
+nearest source of weather data (500 km by default). This distance can be
+changed.
 
 Run simulations even if there are missing years in the observations
-database checkbox <img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />: Normally, when
-a simulation is run using daily data and the input daily database does
-not contain data for one of the years required, BioSIM aborts the
-simulation and sends a message to the Output Message Log window. This
-function can be deactivated.
+database checkbox
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />: Normally, when a simulation is run using daily data and
+the input daily database does not contain data for one of the years
+required, BioSIM aborts the simulation and sends a message to the Output
+Message Log window. This function can be deactivated.
 
 Do not remove temporary files after simulation (for debugging) checkbox
-<img src="E:\Project\doc\English/media/image82.jpeg"
-style="width:0.15625in;height:0.15625in" alt="Cocher" />: Because BioSIM
-normally removes temporary files after a run, this option could be
-useful for a developer who would want to see the temporary input and
-output files of a run.
+<img src="./media/image82.jpeg" style="width:0.15625in;height:0.15625in"
+alt="Cocher" />: Because BioSIM normally removes temporary files after a
+run, this option could be useful for a developer who would want to see
+the temporary input and output files of a run.
 
 Maximum number of CPU to used: to specify the maximum number of CPUs to
 use when a simulation is run (BioSIM uses parallel-processing
