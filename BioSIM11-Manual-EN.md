@@ -934,7 +934,7 @@ The Execute Message Log window shows the last execution notifications.
 The Export window shows all the variables that where selected for export
 (regardless of their dimension).
 
-## <img src="./media/image12.jpg"
+## <img src="./media/image12.png"
 style="width:1.72986in;height:2.35903in" />Project window
 
 The Project window’s toolbar is made up of two rows of buttons.
